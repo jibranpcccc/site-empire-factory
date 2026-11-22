@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-21T08:03:37.039765+00:00",
+  "timestamp": "2026-11-22T09:17:28.303544+00:00",
   "total_processed": 250,
   "success_count": 250,
   "total_added": 250,
@@ -10,7 +10,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Data Science & Python Ninjas"
+        "Hugging Face Community"
       ],
       "total_communities": 77,
       "git_pushed": true,
@@ -24,23 +24,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Community"
+        "r/Midjourney Prompt Hub"
       ],
       "total_communities": 75,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "deals-loot-coupons-hub",
-      "name": "Deals, Loot & Coupons Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/AppHookup \u2014 iOS, Mac & Android Paid Apps Gone Free"
-      ],
-      "total_communities": 100,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -52,9 +38,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "DAAD EPOS Scholarships (Germany)"
+        "MEXT Japanese Government Scholarship"
       ],
       "total_communities": 70,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "deals-loot-coupons-hub",
+      "name": "Deals, Loot & Coupons Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/ConsoleDeals \u2014 PlayStation, Xbox & Switch Savings"
+      ],
+      "total_communities": 100,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -66,7 +66,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/WorkOnline \u2014 Verified Online Jobs & Income"
+        "r/freelance \u2014 Independent Contractors Guild"
       ],
       "total_communities": 51,
       "git_pushed": true,
@@ -80,23 +80,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Hack The Box Community Discord"
+        "r/ethicalhacking Community"
       ],
       "total_communities": 68,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "indie-hackers-micro-saas-hub",
-      "name": "Indie Hackers & Micro-SaaS Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/Entrepreneur Global Business Network"
-      ],
-      "total_communities": 74,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -108,7 +94,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Kubernetes Community Discord"
+        "Kubernetes Global Telegram"
       ],
       "total_communities": 74,
       "git_pushed": true,
@@ -122,9 +108,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Machine Learning Global Discord"
+        "Data Science Global Telegram"
       ],
       "total_communities": 79,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "indie-hackers-micro-saas-hub",
+      "name": "Indie Hackers & Micro-SaaS Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/bootstrap Self-Funded Founders"
+      ],
+      "total_communities": 74,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -136,7 +136,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/godot Open Source Game Engine Guild"
+        "r/PixelArt Showcase & Feedback Guild"
       ],
       "total_communities": 67,
       "git_pushed": true,
@@ -150,7 +150,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/embedded Firmware Engineering"
+        "r/kernel Linux Kernel Engineering"
       ],
       "total_communities": 85,
       "git_pushed": true,
@@ -159,26 +159,12 @@
       "wayback_ok": false
     },
     {
-      "slug": "ios-android-mobile-dev-hub",
-      "name": "Mobile Dev & Flutter Engineers Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/reactnative Community"
-      ],
-      "total_communities": 85,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
       "slug": "no-code-automation-hub",
       "name": "No-Code & AI Automation Agency Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/automation Systems Engineering"
+        "r/AIAgents Autonomous Systems"
       ],
       "total_communities": 77,
       "git_pushed": true,
@@ -187,28 +173,14 @@
       "wayback_ok": false
     },
     {
-      "slug": "fire-personal-finance-hub",
-      "name": "FIRE Movement & Wealth Building Hub",
+      "slug": "ios-android-mobile-dev-hub",
+      "name": "Mobile Dev & Flutter Engineers Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/leanfire - Frugal Early Retirement"
+        "Reactiflux Discord (React Native & Mobile)"
       ],
-      "total_communities": 74,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "dividend-growth-investing-hub",
-      "name": "Dividend Growth & Passive Income Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/stocks - Corporate Earnings & Dividend Hikes"
-      ],
-      "total_communities": 82,
+      "total_communities": 85,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -220,7 +192,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/Daytrading Community"
+        "TradingView Official Telegram"
       ],
       "total_communities": 61,
       "git_pushed": true,
@@ -229,28 +201,14 @@
       "wayback_ok": false
     },
     {
-      "slug": "crypto-defi-yield-hub",
-      "name": "Crypto DeFi & Yield Farming Hub",
+      "slug": "fire-personal-finance-hub",
+      "name": "FIRE Movement & Wealth Building Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/ethfinance Staking & Economics"
+        "r/fatFIRE - High Net Worth Retirement"
       ],
-      "total_communities": 77,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "options-trading-wealth-hub",
-      "name": "Options Trading & Wheel Strategy Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/stocks Equity Research"
-      ],
-      "total_communities": 81,
+      "total_communities": 74,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -262,7 +220,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Property Investing & Deal Sourcing"
+        "Homeowners & Renovation Value Network"
       ],
       "total_communities": 48,
       "git_pushed": true,
@@ -271,28 +229,42 @@
       "wayback_ok": false
     },
     {
-      "slug": "prop-trading-challenge-hub",
-      "name": "Prop Trading Firms & Pass Challenge Hub",
+      "slug": "dividend-growth-investing-hub",
+      "name": "Dividend Growth & Passive Income Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "TradingView Indicators & Pine Script"
+        "r/ValueInvesting - Margin of Safety & Cash Flow"
       ],
-      "total_communities": 48,
+      "total_communities": 82,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
       "wayback_ok": false
     },
     {
-      "slug": "tax-strategies-offshore-hub",
-      "name": "Offshore Banking & Tax Strategy Hub",
+      "slug": "options-trading-wealth-hub",
+      "name": "Options Trading & Wheel Strategy Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/expats Global Relocation Community"
+        "r/investing Long-Term Wealth"
       ],
-      "total_communities": 74,
+      "total_communities": 81,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "crypto-defi-yield-hub",
+      "name": "Crypto DeFi & Yield Farming Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/CryptoCurrency Market Board"
+      ],
+      "total_communities": 77,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -304,9 +276,37 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/CryptoCurrency Global Market Hub"
+        "r/Raydium AMM & Liquidity Pools"
       ],
       "total_communities": 68,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "prop-trading-challenge-hub",
+      "name": "Prop Trading Firms & Pass Challenge Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Options Trading & Volatility Hub"
+      ],
+      "total_communities": 47,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "tax-strategies-offshore-hub",
+      "name": "Offshore Banking & Tax Strategy Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/digitalnomad Location Independent Living"
+      ],
+      "total_communities": 74,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -318,23 +318,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/arbitrum Layer 2 Ecosystem"
+        "r/optimism Collective & RetroPGF"
       ],
       "total_communities": 67,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "ecommerce-amazon-fba-hub",
-      "name": "Amazon FBA & Private Label Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/ecommerce Multi-Channel Retail"
-      ],
-      "total_communities": 62,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -346,9 +332,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/FacebookAds Performance Marketing"
+        "r/PPC Pay-Per-Click Advertising"
       ],
       "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "ecommerce-amazon-fba-hub",
+      "name": "Amazon FBA & Private Label Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/PPC Pay-Per-Click Advertising"
+      ],
+      "total_communities": 62,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -360,7 +360,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/digitalmarketing Acquisition Channels"
+        "r/PPC Pay-Per-Click Advertising"
       ],
       "total_communities": 76,
       "git_pushed": true,
@@ -374,9 +374,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/Linkbuilding Authority Acquisition"
+        "r/content_marketing Editorial Growth"
       ],
       "total_communities": 80,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "copywriting-high-ticket-hub",
+      "name": "High-Ticket Copywriting & Sales Letters Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/marketing Persuasion Science"
+      ],
+      "total_communities": 75,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -388,7 +402,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/sales B2B Consultative Selling"
+        "r/coldemail Cold Outreach Infrastructure"
       ],
       "total_communities": 71,
       "git_pushed": true,
@@ -402,23 +416,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/premiere Adobe Premiere Pro Mastermind"
+        "r/AfterEffects Motion Graphics Guild"
       ],
       "total_communities": 74,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "copywriting-high-ticket-hub",
-      "name": "High-Ticket Copywriting & Sales Letters Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/advertising Creative Campaigns"
-      ],
-      "total_communities": 75,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -430,7 +430,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -444,23 +444,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/nocode Visual Development"
+        "Obsidian Members Discord"
       ],
       "total_communities": 59,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "usmle-medical-residency-hub",
-      "name": "USMLE & International Medical Grads Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/expats Global Relocation Community"
-      ],
-      "total_communities": 74,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -472,23 +458,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/SaaS Software as a Service"
+        "SEO Professionals Discord"
       ],
       "total_communities": 63,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "ielts-toefl-band8-hub",
-      "name": "IELTS & GRE Band 8 Masterclass Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 65,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -500,9 +472,37 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Study Together Official Discord"
+        "Global Scholarships & Grants Feed"
       ],
-      "total_communities": 43,
+      "total_communities": 42,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "usmle-medical-residency-hub",
+      "name": "USMLE & International Medical Grads Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/digitalnomad Location Independent Living"
+      ],
+      "total_communities": 74,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "ielts-toefl-band8-hub",
+      "name": "IELTS & GRE Band 8 Masterclass Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 65,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -514,9 +514,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Study Together Official Discord"
+        "Global Scholarships & Grants Feed"
       ],
-      "total_communities": 41,
+      "total_communities": 40,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -528,9 +528,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Study Together Official Discord"
+        "Global Scholarships & Grants Feed"
       ],
-      "total_communities": 41,
+      "total_communities": 40,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -542,7 +542,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -556,7 +556,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 58,
       "git_pushed": true,
@@ -570,7 +570,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/unrealengine Creators"
+        "Game Dev League Discord"
       ],
       "total_communities": 40,
       "git_pushed": true,
@@ -584,7 +584,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -598,9 +598,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Study Together Official Discord"
+        "Global Scholarships & Grants Feed"
       ],
-      "total_communities": 43,
+      "total_communities": 42,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -612,21 +612,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 65,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "valorant-scrims-competitive-hub",
-      "name": "Valorant Scrims & Premier Teams Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -640,7 +626,21 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 65,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "valorant-scrims-competitive-hub",
+      "name": "Valorant Scrims & Premier Teams Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -654,51 +654,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "dnd-tabletop-campaigns-hub",
-      "name": "D&D 5e & Tabletop RPG Campaigns Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 58,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "speedrunning-glitches-hub",
-      "name": "Speedrunners & Game Glitch Hunters Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/unrealengine Creators"
-      ],
-      "total_communities": 40,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "cs2-lineups-premier-hub",
-      "name": "Counter-Strike 2 Premier & Smokes Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/financialindependence FIRE Hub"
-      ],
-      "total_communities": 70,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -710,7 +668,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -724,9 +682,51 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/unrealengine Creators"
+        "Game Dev League Discord"
       ],
       "total_communities": 40,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "dnd-tabletop-campaigns-hub",
+      "name": "D&D 5e & Tabletop RPG Campaigns Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 58,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "speedrunning-glitches-hub",
+      "name": "Speedrunners & Game Glitch Hunters Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Game Dev League Discord"
+      ],
+      "total_communities": 40,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "cs2-lineups-premier-hub",
+      "name": "Counter-Strike 2 Premier & Smokes Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/wallstreetbets Alpha & Options"
+      ],
+      "total_communities": 70,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -738,7 +738,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/unrealengine Creators"
+        "Game Dev League Discord"
       ],
       "total_communities": 40,
       "git_pushed": true,
@@ -752,37 +752,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 58,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "biohacking-longevity-hub",
-      "name": "Biohacking & Longevity Protocols Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/bugbounty Hunters"
-      ],
-      "total_communities": 70,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "calisthenics-street-workout-hub",
-      "name": "Calisthenics & Bodyweight Athlete Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 65,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -794,7 +766,21 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 65,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "calisthenics-street-workout-hub",
+      "name": "Calisthenics & Bodyweight Athlete Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -808,7 +794,49 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 65,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "biohacking-longevity-hub",
+      "name": "Biohacking & Longevity Protocols Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Hack The Box Official Discord"
+      ],
+      "total_communities": 70,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "stoicism-ancient-philosophy-hub",
+      "name": "Modern Stoics & Philosophy Collective",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 58,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "book-clubs-readers-lounge-hub",
+      "name": "Book Clubs & Deep Reading Collective",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -822,49 +850,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 65,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "book-clubs-readers-lounge-hub",
-      "name": "Book Clubs & Deep Reading Collective",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 65,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "stoicism-ancient-philosophy-hub",
-      "name": "Modern Stoics & Philosophy Collective",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 58,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "audiophile-high-fidelity-hub",
-      "name": "Audiophiles & Hi-Fi Headphone Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -878,7 +864,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -892,9 +878,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 58,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "audiophile-high-fidelity-hub",
+      "name": "Audiophiles & Hi-Fi Headphone Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 65,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -906,7 +906,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/CryptoCurrency Global Market Hub"
+        "r/Raydium AMM & Liquidity Pools"
       ],
       "total_communities": 69,
       "git_pushed": true,
@@ -920,7 +920,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/programming International"
+        "The Programmer's Hangout"
       ],
       "total_communities": 68,
       "git_pushed": true,
@@ -934,7 +934,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 57,
       "git_pushed": true,
@@ -948,9 +948,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/aws Cloud Architects"
+        "DevOps Global Discord"
       ],
-      "total_communities": 52,
+      "total_communities": 51,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -962,9 +962,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/FacebookAds Performance Marketing"
+        "r/PPC Pay-Per-Click Advertising"
       ],
       "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "prompt-engineering-mastery-hub",
+      "name": "Prompt Engineering & Context Design Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 57,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -976,7 +990,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Pegasus Entrepreneur Discord"
+        "r/IndieHackers Bootstrappers"
       ],
       "total_communities": 48,
       "git_pushed": true,
@@ -990,7 +1004,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/Nootropics Cognitive Enhancement"
+        "r/intermittentfasting Metabolic Health"
       ],
       "total_communities": 39,
       "git_pushed": true,
@@ -999,40 +1013,12 @@
       "wayback_ok": false
     },
     {
-      "slug": "smart-home-homeassistant-hub",
-      "name": "Home Assistant & Local Smart Home Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/smarthome Connected Living & IoT"
-      ],
-      "total_communities": 50,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "prompt-engineering-mastery-hub",
-      "name": "Prompt Engineering & Context Design Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 57,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
       "slug": "cyber-threat-intelligence-hub",
       "name": "Cyber Threat Intelligence & OSINT Collective",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/netsec Network Security & Exploits"
+        "r/Malware Reverse Engineering & Sandboxing"
       ],
       "total_communities": 41,
       "git_pushed": true,
@@ -1046,7 +1032,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/runwayml Gen-3 & AI Motion Tools"
+        "r/ComfyUI Node-Based Generative Video"
       ],
       "total_communities": 38,
       "git_pushed": true,
@@ -1060,9 +1046,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/cybersecurity Defensive & Offensive Ops"
+        "r/OSINT Reconnaissance & Asset Discovery"
       ],
       "total_communities": 51,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "smart-home-homeassistant-hub",
+      "name": "Home Assistant & Local Smart Home Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/homelab Self-Hosted Servers & Hardware"
+      ],
+      "total_communities": 50,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1074,9 +1074,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Algorithmic & Quantitative Trading"
+        "TradingView Indicators & Pine Script"
       ],
       "total_communities": 47,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "notion-systems-productivity-hub",
+      "name": "Notion Systems & Second Brain Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/GetOrganized Daily Routines & Systems"
+      ],
+      "total_communities": 55,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1088,7 +1102,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/vfx CGI & Cinematic Compositing"
+        "r/gamedev Technical Art & Shaders"
       ],
       "total_communities": 45,
       "git_pushed": true,
@@ -1102,7 +1116,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/workfromhome Home Office & Ergonomics"
+        "r/leetcode Algorithmic Interview Mastery"
       ],
       "total_communities": 48,
       "git_pushed": true,
@@ -1116,7 +1130,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Landlords & Asset Managers Guild"
+        "Property Investing & Deal Sourcing"
       ],
       "total_communities": 48,
       "git_pushed": true,
@@ -1130,23 +1144,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/premiere Adobe Premiere Pro Mastermind"
+        "r/AfterEffects Motion Graphics Guild"
       ],
       "total_communities": 74,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "notion-systems-productivity-hub",
-      "name": "Notion Systems & Second Brain Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/PKMS Personal Knowledge Management"
-      ],
-      "total_communities": 55,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1158,9 +1158,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/expats Global Relocation Community"
+        "r/IWantOut Emigration & Visas"
       ],
       "total_communities": 73,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "fintech-embedded-banking-hub",
+      "name": "Fintech & Embedded Banking Developers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 58,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1172,7 +1186,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 58,
       "git_pushed": true,
@@ -1186,23 +1200,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/advertising Creative Campaigns"
+        "r/marketing Persuasion Science"
       ],
       "total_communities": 75,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "fintech-embedded-banking-hub",
-      "name": "Fintech & Embedded Banking Developers Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 58,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1214,23 +1214,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/bugbounty Hunters"
+        "Hack The Box Official Discord"
       ],
       "total_communities": 51,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "creative-indie-filmmakers-hub",
-      "name": "Indie Filmmakers & Cinema Gear Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 65,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1242,9 +1228,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/programming International"
+        "The Programmer's Hangout"
       ],
       "total_communities": 68,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "creative-indie-filmmakers-hub",
+      "name": "Indie Filmmakers & Cinema Gear Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 65,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1256,7 +1256,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/shopify Store Owners"
+        "E-Commerce Sellers Discord"
       ],
       "total_communities": 36,
       "git_pushed": true,
@@ -1270,23 +1270,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/ethtrader Yield & Market Discussion"
+        "r/CryptoCurrency Global Network"
       ],
       "total_communities": 62,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "no-code-bubble-automation-hub",
-      "name": "No-Code Web Apps & Bubble.io Builders Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/Airtable Relational Databases"
-      ],
-      "total_communities": 65,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1298,7 +1284,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/kubernetes Cloud Native"
+        "r/docker Containerization"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -1312,7 +1298,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/PPC Paid Advertising"
+        "r/content_marketing Content Strategy"
       ],
       "total_communities": 61,
       "git_pushed": true,
@@ -1326,7 +1312,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/webdesign Visual Web Crafts"
+        "r/interactiondesign Motion & Flows"
       ],
       "total_communities": 61,
       "git_pushed": true,
@@ -1335,14 +1321,14 @@
       "wayback_ok": false
     },
     {
-      "slug": "sound-design-music-production-hub",
-      "name": "Electronic Music Production & Synthesizer Hub",
+      "slug": "no-code-bubble-automation-hub",
+      "name": "No-Code Web Apps & Bubble.io Builders Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/audioengineering Studio Engineering"
+        "r/Integromat Make Automation"
       ],
-      "total_communities": 64,
+      "total_communities": 65,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1354,9 +1340,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/ecommerce Multi-Channel Retail"
+        "r/PPC Pay-Per-Click Advertising"
       ],
       "total_communities": 62,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "sound-design-music-production-hub",
+      "name": "Electronic Music Production & Synthesizer Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/ableton Live Workflows"
+      ],
+      "total_communities": 64,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1368,7 +1368,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/Bogleheads Passive Indexing"
+        "r/personalfinance Money Management"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -1382,7 +1382,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/freelance Independent Contractors"
+        "r/Upwork Marketplace Mastery"
       ],
       "total_communities": 61,
       "git_pushed": true,
@@ -1396,7 +1396,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/audiodrama Audio Fiction"
+        "r/voiceacting Voice Over Artists"
       ],
       "total_communities": 63,
       "git_pushed": true,
@@ -1410,7 +1410,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 57,
       "git_pushed": true,
@@ -1424,7 +1424,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
       "git_pushed": true,
@@ -1438,7 +1438,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 57,
       "git_pushed": true,
@@ -1452,7 +1452,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 57,
       "git_pushed": true,
@@ -1466,9 +1466,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/financialindependence FIRE Hub"
+        "r/wallstreetbets Alpha & Options"
       ],
       "total_communities": 69,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "golang-backend-cloud-hub",
+      "name": "Golang Cloud Backend Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "DevOps Global Discord"
+      ],
+      "total_communities": 58,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1480,7 +1494,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -1494,7 +1508,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 57,
       "git_pushed": true,
@@ -1508,23 +1522,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/bugbounty Hunters"
+        "Hack The Box Official Discord"
       ],
       "total_communities": 50,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "golang-backend-cloud-hub",
-      "name": "Golang Cloud Backend Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/aws Cloud Architects"
-      ],
-      "total_communities": 58,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1536,7 +1536,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/smarthome Connected Living & IoT"
+        "r/homelab Self-Hosted Servers & Hardware"
       ],
       "total_communities": 50,
       "git_pushed": true,
@@ -1550,7 +1550,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/cybersecurity Defensive & Offensive Ops"
+        "r/OSINT Reconnaissance & Asset Discovery"
       ],
       "total_communities": 50,
       "git_pushed": true,
@@ -1564,7 +1564,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/vfx CGI & Cinematic Compositing"
+        "r/gamedev Technical Art & Shaders"
       ],
       "total_communities": 45,
       "git_pushed": true,
@@ -1578,7 +1578,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/unrealengine Creators"
+        "Game Dev League Discord"
       ],
       "total_communities": 40,
       "git_pushed": true,
@@ -1592,7 +1592,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/SaaS Software as a Service"
+        "SEO Professionals Discord"
       ],
       "total_communities": 35,
       "git_pushed": true,
@@ -1606,51 +1606,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/FacebookAds Performance Marketing"
+        "r/PPC Pay-Per-Click Advertising"
       ],
       "total_communities": 62,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "high-yield-treasury-wealth-hub",
-      "name": "High-Yield Cash & Treasury Bills Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/financialindependence FIRE Hub"
-      ],
-      "total_communities": 69,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "biohacking-longevity-protocols-hub",
-      "name": "Biohacking & Longevity Protocols Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/Nootropics Cognitive Enhancement"
-      ],
-      "total_communities": 39,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "remote-tech-careers-salary-hub",
-      "name": "Remote Tech Career & Salary Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/workfromhome Home Office & Ergonomics"
-      ],
-      "total_communities": 48,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1662,7 +1620,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/PKMS Personal Knowledge Management"
+        "r/GetOrganized Daily Routines & Systems"
       ],
       "total_communities": 55,
       "git_pushed": true,
@@ -1671,28 +1629,42 @@
       "wayback_ok": false
     },
     {
-      "slug": "flutter-multiplatform-engineers-hub",
-      "name": "Flutter & Multi-Platform Engineers Hub",
+      "slug": "biohacking-longevity-protocols-hub",
+      "name": "Biohacking & Longevity Protocols Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/programming International"
+        "r/intermittentfasting Metabolic Health"
       ],
-      "total_communities": 67,
+      "total_communities": 39,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
       "wayback_ok": false
     },
     {
-      "slug": "vue-nuxt-fullstack-hub",
-      "name": "Vue 3 & Nuxt Fullstack Hub",
+      "slug": "high-yield-treasury-wealth-hub",
+      "name": "High-Yield Cash & Treasury Bills Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "r/wallstreetbets Alpha & Options"
       ],
-      "total_communities": 56,
+      "total_communities": 69,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "remote-tech-careers-salary-hub",
+      "name": "Remote Tech Career & Salary Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/leetcode Algorithmic Interview Mastery"
+      ],
+      "total_communities": 48,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1704,9 +1676,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 57,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "flutter-multiplatform-engineers-hub",
+      "name": "Flutter & Multi-Platform Engineers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "The Programmer's Hangout"
+      ],
+      "total_communities": 67,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1718,7 +1704,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Hugging Face Community Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -1727,14 +1713,14 @@
       "wayback_ok": false
     },
     {
-      "slug": "sre-incident-response-devops-hub",
-      "name": "DevOps SRE & Incident Response Hub",
+      "slug": "vue-nuxt-fullstack-hub",
+      "name": "Vue 3 & Nuxt Fullstack Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/aws Cloud Architects"
+        "Midjourney Official Discord"
       ],
-      "total_communities": 50,
+      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1746,9 +1732,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 57,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "sre-incident-response-devops-hub",
+      "name": "DevOps SRE & Incident Response Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "DevOps Global Discord"
+      ],
+      "total_communities": 50,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1760,23 +1760,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/programming International"
+        "The Programmer's Hangout"
       ],
       "total_communities": 67,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "pytorch-deep-learning-research-hub",
-      "name": "Deep Learning & PyTorch Researchers Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 57,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1788,9 +1774,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/IndieHackers Bootstrappers"
+        "r/growthhacking Scaling Hub"
       ],
       "total_communities": 48,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "pytorch-deep-learning-research-hub",
+      "name": "Deep Learning & PyTorch Researchers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 57,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1802,7 +1802,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Landlords & Asset Managers Guild"
+        "Property Investing & Deal Sourcing"
       ],
       "total_communities": 50,
       "git_pushed": true,
@@ -1816,37 +1816,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/IndieHackers Bootstrappers"
+        "r/growthhacking Scaling Hub"
       ],
       "total_communities": 48,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "blender-3d-modeling-animation-hub",
-      "name": "Blender 3D Modeling & Animation Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/vfx CGI & Cinematic Compositing"
-      ],
-      "total_communities": 45,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "music-production-audio-engineering-hub",
-      "name": "Audio Engineering & Music Production Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/ableton Live Workflows"
-      ],
-      "total_communities": 61,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1858,9 +1830,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/financialindependence FIRE Hub"
+        "r/wallstreetbets Alpha & Options"
       ],
       "total_communities": 72,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "music-production-audio-engineering-hub",
+      "name": "Audio Engineering & Music Production Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/FL_Studio Image-Line Guild"
+      ],
+      "total_communities": 61,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1872,7 +1858,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/digitalmarketing Acquisition Channels"
+        "r/PPC Pay-Per-Click Advertising"
       ],
       "total_communities": 76,
       "git_pushed": true,
@@ -1881,14 +1867,14 @@
       "wayback_ok": false
     },
     {
-      "slug": "zk-proofs-cryptography-hub",
-      "name": "Zero-Knowledge Proofs & Cryptography Hub",
+      "slug": "blender-3d-modeling-animation-hub",
+      "name": "Blender 3D Modeling & Animation Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/solana High Throughput"
+        "r/gamedev Technical Art & Shaders"
       ],
-      "total_communities": 49,
+      "total_communities": 45,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1900,9 +1886,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 65,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "zk-proofs-cryptography-hub",
+      "name": "Zero-Knowledge Proofs & Cryptography Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Ethereum Official Discord"
+      ],
+      "total_communities": 49,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1914,7 +1914,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/kubernetes Cloud Native"
+        "r/docker Containerization"
       ],
       "total_communities": 55,
       "git_pushed": true,
@@ -1928,7 +1928,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/SaaS Software as a Service"
+        "SEO Professionals Discord"
       ],
       "total_communities": 35,
       "git_pushed": true,
@@ -1942,7 +1942,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/shopify Store Owners"
+        "E-Commerce Sellers Discord"
       ],
       "total_communities": 36,
       "git_pushed": true,
@@ -1956,9 +1956,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/PKMS Personal Knowledge Management"
+        "r/GetOrganized Daily Routines & Systems"
       ],
       "total_communities": 55,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "clean-architecture-ddd-hub",
+      "name": "Clean Architecture & Domain Driven Design Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -1970,21 +1984,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 56,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "digital-forensics-incident-hub",
-      "name": "Cybersecurity Incident Forensics Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -1998,7 +1998,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/programming International"
+        "The Programmer's Hangout"
       ],
       "total_communities": 67,
       "git_pushed": true,
@@ -2007,12 +2007,12 @@
       "wayback_ok": false
     },
     {
-      "slug": "clean-architecture-ddd-hub",
-      "name": "Clean Architecture & Domain Driven Design Hub",
+      "slug": "langchain-llamaindex-ai-hub",
+      "name": "LangChain & LlamaIndex AI Developers Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -2026,7 +2026,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/financialindependence FIRE Hub"
+        "r/wallstreetbets Alpha & Options"
       ],
       "total_communities": 71,
       "git_pushed": true,
@@ -2035,28 +2035,14 @@
       "wayback_ok": false
     },
     {
-      "slug": "langchain-llamaindex-ai-hub",
-      "name": "LangChain & LlamaIndex AI Developers Hub",
+      "slug": "digital-forensics-incident-hub",
+      "name": "Cybersecurity Incident Forensics Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "robotics-ros2-engineers-hub",
-      "name": "Robotics & ROS 2 Engineers Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 64,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2068,37 +2054,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Landlords & Asset Managers Guild"
+        "Property Investing & Deal Sourcing"
       ],
       "total_communities": 50,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "shopify-developers-theme-hub",
-      "name": "Shopify App & Theme Developers Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/FacebookAds Performance Marketing"
-      ],
-      "total_communities": 62,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "fintech-payment-gateways-hub",
-      "name": "Fintech & Payment Gateway Engineers Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2110,9 +2068,51 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/SaaS Software as a Service"
+        "SEO Professionals Discord"
       ],
       "total_communities": 35,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "robotics-ros2-engineers-hub",
+      "name": "Robotics & ROS 2 Engineers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "fintech-payment-gateways-hub",
+      "name": "Fintech & Payment Gateway Engineers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 56,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "shopify-developers-theme-hub",
+      "name": "Shopify App & Theme Developers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/PPC Pay-Per-Click Advertising"
+      ],
+      "total_communities": 62,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2124,23 +2124,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/audioengineering Studio Engineering"
+        "r/ableton Live Workflows"
       ],
       "total_communities": 61,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "web-scraping-automation-hub",
-      "name": "Web Scraping & Headless Automation Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/nocode Visual Development"
-      ],
-      "total_communities": 44,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2152,7 +2138,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -2166,9 +2152,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/premiere Adobe Premiere Pro Mastermind"
+        "r/AfterEffects Motion Graphics Guild"
       ],
       "total_communities": 74,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "web-scraping-automation-hub",
+      "name": "Web Scraping & Headless Automation Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Obsidian Members Discord"
+      ],
+      "total_communities": 44,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2180,23 +2180,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/bugbounty Hunters"
+        "Hack The Box Official Discord"
       ],
       "total_communities": 50,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "high-performance-cpp-hub",
-      "name": "High-Performance C++ & Game Engines Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/unrealengine Creators"
-      ],
-      "total_communities": 39,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2208,7 +2194,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/programming International"
+        "The Programmer's Hangout"
       ],
       "total_communities": 67,
       "git_pushed": true,
@@ -2222,7 +2208,35 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 56,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "high-performance-cpp-hub",
+      "name": "High-Performance C++ & Game Engines Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Game Dev League Discord"
+      ],
+      "total_communities": 39,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "computer-vision-yolo-engineers-hub",
+      "name": "Computer Vision & YOLO Engineers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -2236,37 +2250,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "computer-vision-yolo-engineers-hub",
-      "name": "Computer Vision & YOLO Engineers Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 56,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "ai-voice-synthesis-cloning-hub",
-      "name": "AI Voice Synthesis & Cloning Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2278,7 +2264,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -2287,14 +2273,14 @@
       "wayback_ok": false
     },
     {
-      "slug": "kubernetes-operators-cloud-native-hub",
-      "name": "Kubernetes Operators & Cloud Native Hub",
+      "slug": "ai-voice-synthesis-cloning-hub",
+      "name": "AI Voice Synthesis & Cloning Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/aws Cloud Architects"
+        "Midjourney Official Discord"
       ],
-      "total_communities": 50,
+      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2306,7 +2292,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -2320,9 +2306,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "kubernetes-operators-cloud-native-hub",
+      "name": "Kubernetes Operators & Cloud Native Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "DevOps Global Discord"
+      ],
+      "total_communities": 50,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2334,23 +2334,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/programming International"
+        "The Programmer's Hangout"
       ],
       "total_communities": 67,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "wasm-webassembly-systems-hub",
-      "name": "WASM & WebAssembly Systems Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 64,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2362,7 +2348,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/unrealengine Creators"
+        "Game Dev League Discord"
       ],
       "total_communities": 39,
       "git_pushed": true,
@@ -2376,9 +2362,51 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/programming International"
+        "The Programmer's Hangout"
       ],
       "total_communities": 67,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "wasm-webassembly-systems-hub",
+      "name": "WASM & WebAssembly Systems Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "devsecops-cicd-security-hub",
+      "name": "DevSecOps & CI/CD Security Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 56,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "futures-daytrading-volume-profile-hub",
+      "name": "Futures Daytrading & Volume Profile Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/wallstreetbets Alpha & Options"
+      ],
+      "total_communities": 71,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2390,7 +2418,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -2404,7 +2432,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/solana High Throughput"
+        "Ethereum Official Discord"
       ],
       "total_communities": 48,
       "git_pushed": true,
@@ -2418,37 +2446,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/financialindependence FIRE Hub"
+        "r/wallstreetbets Alpha & Options"
       ],
       "total_communities": 71,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "futures-daytrading-volume-profile-hub",
-      "name": "Futures Daytrading & Volume Profile Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/financialindependence FIRE Hub"
-      ],
-      "total_communities": 71,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "devsecops-cicd-security-hub",
-      "name": "DevSecOps & CI/CD Security Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2460,7 +2460,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Landlords & Asset Managers Guild"
+        "Property Investing & Deal Sourcing"
       ],
       "total_communities": 50,
       "git_pushed": true,
@@ -2474,7 +2474,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/financialindependence FIRE Hub"
+        "r/wallstreetbets Alpha & Options"
       ],
       "total_communities": 71,
       "git_pushed": true,
@@ -2488,7 +2488,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -2502,7 +2502,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/ethtrader Yield & Market Discussion"
+        "r/CryptoCurrency Global Network"
       ],
       "total_communities": 61,
       "git_pushed": true,
@@ -2516,21 +2516,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/financialindependence FIRE Hub"
-      ],
-      "total_communities": 71,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "private-banking-family-office-wealth-hub",
-      "name": "Private Banking & Family Office Wealth Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/financialindependence FIRE Hub"
+        "r/wallstreetbets Alpha & Options"
       ],
       "total_communities": 71,
       "git_pushed": true,
@@ -2544,7 +2530,21 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/financialindependence FIRE Hub"
+        "r/wallstreetbets Alpha & Options"
+      ],
+      "total_communities": 71,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "private-banking-family-office-wealth-hub",
+      "name": "Private Banking & Family Office Wealth Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/wallstreetbets Alpha & Options"
       ],
       "total_communities": 71,
       "git_pushed": true,
@@ -2558,7 +2558,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/financialindependence FIRE Hub"
+        "r/wallstreetbets Alpha & Options"
       ],
       "total_communities": 71,
       "git_pushed": true,
@@ -2572,7 +2572,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/bugbounty Hunters"
+        "Hack The Box Official Discord"
       ],
       "total_communities": 50,
       "git_pushed": true,
@@ -2586,7 +2586,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/financialindependence FIRE Hub"
+        "r/wallstreetbets Alpha & Options"
       ],
       "total_communities": 71,
       "git_pushed": true,
@@ -2600,37 +2600,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Landlords & Asset Managers Guild"
+        "Property Investing & Deal Sourcing"
       ],
       "total_communities": 50,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "shopify-app-developers-ecosystem-hub",
-      "name": "Shopify App Developers & Ecosystem Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/FacebookAds Performance Marketing"
-      ],
-      "total_communities": 62,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "tiktok-shop-creators-affiliate-arbitrage-hub",
-      "name": "TikTok Shop Creators & Affiliate Arbitrage Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/digitalmarketing Acquisition Channels"
-      ],
-      "total_communities": 75,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2642,7 +2614,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -2656,9 +2628,37 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "shopify-app-developers-ecosystem-hub",
+      "name": "Shopify App Developers & Ecosystem Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/PPC Pay-Per-Click Advertising"
+      ],
+      "total_communities": 62,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "tiktok-shop-creators-affiliate-arbitrage-hub",
+      "name": "TikTok Shop Creators & Affiliate Arbitrage Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/PPC Pay-Per-Click Advertising"
+      ],
+      "total_communities": 75,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2670,7 +2670,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/IndieHackers Bootstrappers"
+        "r/growthhacking Scaling Hub"
       ],
       "total_communities": 48,
       "git_pushed": true,
@@ -2684,7 +2684,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -2698,23 +2698,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "programmatic-seo-scaled-publishing-hub",
-      "name": "Programmatic SEO & Scaled Publishing Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/digitalmarketing Performance Media"
-      ],
-      "total_communities": 61,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2726,51 +2712,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "creator-brand-sponsorships-agency-hub",
-      "name": "Creator Brand Sponsorships & Agency Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/shopify Store Owners"
-      ],
-      "total_communities": 32,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "amazon-wholesale-fba-distributors-guild",
-      "name": "Amazon Wholesale & FBA Distributors Guild",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/shopify Store Owners"
-      ],
-      "total_communities": 32,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "print-on-demand-etsy-scale-hub",
-      "name": "Print on Demand & Etsy Scale Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2782,9 +2726,65 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "print-on-demand-etsy-scale-hub",
+      "name": "Print on Demand & Etsy Scale Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 56,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "creator-brand-sponsorships-agency-hub",
+      "name": "Creator Brand Sponsorships & Agency Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "E-Commerce Sellers Discord"
+      ],
+      "total_communities": 32,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "programmatic-seo-scaled-publishing-hub",
+      "name": "Programmatic SEO & Scaled Publishing Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/PPC Paid Advertising"
+      ],
+      "total_communities": 61,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "amazon-wholesale-fba-distributors-guild",
+      "name": "Amazon Wholesale & FBA Distributors Guild",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "E-Commerce Sellers Discord"
+      ],
+      "total_communities": 32,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2796,37 +2796,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/IndieHackers Bootstrappers"
+        "r/growthhacking Scaling Hub"
       ],
       "total_communities": 48,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "digital-product-flipping-empire-flippers-hub",
-      "name": "Digital Product Flipping & Empire Flippers Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/SaaS Software as a Service"
-      ],
-      "total_communities": 35,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "study-in-australia-post-study-work-visas-hub",
-      "name": "Study in Australia & Post-Study Work Visas Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Study Together Official Discord"
-      ],
-      "total_communities": 35,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2838,7 +2810,21 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/SaaS Software as a Service"
+        "SEO Professionals Discord"
+      ],
+      "total_communities": 35,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "digital-product-flipping-empire-flippers-hub",
+      "name": "Digital Product Flipping & Empire Flippers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "SEO Professionals Discord"
       ],
       "total_communities": 35,
       "git_pushed": true,
@@ -2852,7 +2838,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/IndieHackers Bootstrappers"
+        "r/growthhacking Scaling Hub"
       ],
       "total_communities": 48,
       "git_pushed": true,
@@ -2861,28 +2847,14 @@
       "wayback_ok": false
     },
     {
-      "slug": "study-in-uk-chevening-scholars-hub",
-      "name": "Study in UK & Chevening Scholars Hub",
+      "slug": "study-in-australia-post-study-work-visas-hub",
+      "name": "Study in Australia & Post-Study Work Visas Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "Global Scholarships & Grants Feed"
       ],
-      "total_communities": 64,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "spain-portugal-digital-nomad-visas-hub",
-      "name": "Spain & Portugal Digital Nomad Visas Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 56,
+      "total_communities": 35,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2894,7 +2866,21 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "study-in-uk-chevening-scholars-hub",
+      "name": "Study in UK & Chevening Scholars Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -2908,9 +2894,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/expats Global Relocation Community"
+        "r/digitalnomad Location Independent Living"
       ],
       "total_communities": 73,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "spain-portugal-digital-nomad-visas-hub",
+      "name": "Spain & Portugal Digital Nomad Visas Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2922,37 +2922,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "pmp-agile-certified-project-managers-hub",
-      "name": "PMP & Agile Certified Project Managers Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 64,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "aws-certified-solutions-architects-guild",
-      "name": "AWS Certified Solutions Architects Guild",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/aws Cloud Architects"
-      ],
-      "total_communities": 50,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -2964,7 +2936,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/bugbounty Hunters"
+        "Hack The Box Official Discord"
       ],
       "total_communities": 50,
       "git_pushed": true,
@@ -2978,7 +2950,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -2992,9 +2964,37 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Study Together Official Discord"
+        "Global Scholarships & Grants Feed"
       ],
       "total_communities": 35,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "aws-certified-solutions-architects-guild",
+      "name": "AWS Certified Solutions Architects Guild",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "DevOps Global Discord"
+      ],
+      "total_communities": 50,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "pmp-agile-certified-project-managers-hub",
+      "name": "PMP & Agile Certified Project Managers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 64,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -3006,23 +3006,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/digitalmarketing Acquisition Channels"
+        "r/PPC Pay-Per-Click Advertising"
       ],
       "total_communities": 75,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "german-language-b2-c1-testdaf-prep-hub",
-      "name": "German Language B2-C1 TestDaF Preparation Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 64,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -3034,7 +3020,21 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "german-language-b2-c1-testdaf-prep-hub",
+      "name": "German Language B2-C1 TestDaF Preparation Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -3048,7 +3048,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/bugbounty Hunters"
+        "Hack The Box Official Discord"
       ],
       "total_communities": 50,
       "git_pushed": true,
@@ -3062,7 +3062,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/runwayml Gen-3 & AI Motion Tools"
+        "r/ComfyUI Node-Based Generative Video"
       ],
       "total_communities": 38,
       "git_pushed": true,
@@ -3076,7 +3076,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/vfx CGI & Cinematic Compositing"
+        "r/gamedev Technical Art & Shaders"
       ],
       "total_communities": 45,
       "git_pushed": true,
@@ -3090,7 +3090,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -3104,7 +3104,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -3118,7 +3118,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/unrealengine Creators"
+        "Game Dev League Discord"
       ],
       "total_communities": 39,
       "git_pushed": true,
@@ -3132,7 +3132,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/audioengineering Studio Engineering"
+        "r/ableton Live Workflows"
       ],
       "total_communities": 61,
       "git_pushed": true,
@@ -3146,7 +3146,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -3160,49 +3160,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/audioengineering Studio Engineering"
-      ],
-      "total_communities": 30,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "color-grading-davinci-resolve-studio-hub",
-      "name": "Color Grading & DaVinci Resolve Studio Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/MechanicalKeyboards Custom Builders"
-      ],
-      "total_communities": 34,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "figma-design-systems-ui-architects-hub",
-      "name": "Figma Design System Leaders & UI Architects Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/webdesign Visual Web Crafts"
-      ],
-      "total_communities": 30,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "font-designers-kinetic-typography-guild",
-      "name": "Font Designers & Kinetic Typography Guild",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
+        "r/ableton Live Workflows"
       ],
       "total_communities": 30,
       "git_pushed": true,
@@ -3216,7 +3174,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/unrealengine Creators"
+        "Game Dev League Discord"
       ],
       "total_communities": 30,
       "git_pushed": true,
@@ -3225,12 +3183,40 @@
       "wayback_ok": false
     },
     {
-      "slug": "generative-music-modular-eurorack-hub",
-      "name": "Generative Music & Modular Eurorack Synthesizers Hub",
+      "slug": "figma-design-systems-ui-architects-hub",
+      "name": "Figma Design System Leaders & UI Architects Hub",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/audioengineering Studio Engineering"
+        "r/interactiondesign Motion & Flows"
+      ],
+      "total_communities": 30,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "color-grading-davinci-resolve-studio-hub",
+      "name": "Color Grading & DaVinci Resolve Studio Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/headphones High Fidelity Audio"
+      ],
+      "total_communities": 35,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "font-designers-kinetic-typography-guild",
+      "name": "Font Designers & Kinetic Typography Guild",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
       ],
       "total_communities": 30,
       "git_pushed": true,
@@ -3244,9 +3230,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/MechanicalKeyboards Custom Builders"
+        "r/headphones High Fidelity Audio"
       ],
-      "total_communities": 34,
+      "total_communities": 35,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "generative-music-modular-eurorack-hub",
+      "name": "Generative Music & Modular Eurorack Synthesizers Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/ableton Live Workflows"
+      ],
+      "total_communities": 30,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -3258,7 +3258,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 30,
       "git_pushed": true,
@@ -3272,7 +3272,35 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/unrealengine Creators"
+        "Game Dev League Discord"
+      ],
+      "total_communities": 30,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "league-of-legends-clash-meta-hub",
+      "name": "League of Legends Tier 1 Clash & Meta Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "r/headphones High Fidelity Audio"
+      ],
+      "total_communities": 35,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "fighting-game-community-frame-data-guild",
+      "name": "Fighting Game Community & Frame Data Guild",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Game Dev League Discord"
       ],
       "total_communities": 30,
       "git_pushed": true,
@@ -3286,23 +3314,23 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/MechanicalKeyboards Custom Builders"
+        "r/headphones High Fidelity Audio"
       ],
-      "total_communities": 34,
+      "total_communities": 35,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
       "wayback_ok": false
     },
     {
-      "slug": "league-of-legends-clash-meta-hub",
-      "name": "League of Legends Tier 1 Clash & Meta Hub",
+      "slug": "osrs-ironmen-raids-guild",
+      "name": "Old School RuneScape Ironmen & Raids Guild",
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/MechanicalKeyboards Custom Builders"
+        "Midjourney Official Discord"
       ],
-      "total_communities": 34,
+      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -3314,23 +3342,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/MechanicalKeyboards Custom Builders"
+        "r/headphones High Fidelity Audio"
       ],
-      "total_communities": 34,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "fighting-game-community-frame-data-guild",
-      "name": "Fighting Game Community & Frame Data Guild",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "r/unrealengine Creators"
-      ],
-      "total_communities": 30,
+      "total_communities": 35,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -3342,23 +3356,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "custom-pc-watercooling-overclocking-guild",
-      "name": "Custom PC Watercooling & Overclocking Guild",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 64,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -3370,7 +3370,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
       "git_pushed": true,
@@ -3384,23 +3384,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "osrs-ironmen-raids-guild",
-      "name": "Old School RuneScape Ironmen & Raids Guild",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -3412,49 +3398,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "OpenAI Official Discord"
-      ],
-      "total_communities": 56,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "f1-fantasy-race-strategy-fanatics-hub",
-      "name": "F1 Fantasy & Race Strategy Fanatics Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 64,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "speedcubing-algorithms-hub",
-      "name": "Speedcubing & Rubiks Clock Algorithms Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "Technology & Science Discord"
-      ],
-      "total_communities": 64,
-      "git_pushed": true,
-      "websub_ok": true,
-      "indexnow_ok": true,
-      "wayback_ok": false
-    },
-    {
-      "slug": "miniature-painting-warhammer-40k-hub",
-      "name": "Miniature Painting & Warhammer 40k Hobby Hub",
-      "status": "success",
-      "added_count": 1,
-      "fresh_titles": [
-        "OpenAI Official Discord"
+        "Midjourney Official Discord"
       ],
       "total_communities": 56,
       "git_pushed": true,
@@ -3468,9 +3412,65 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "Technology & Science Discord"
+        "TechCrunch Official Channel"
       ],
       "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "custom-pc-watercooling-overclocking-guild",
+      "name": "Custom PC Watercooling & Overclocking Guild",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "speedcubing-algorithms-hub",
+      "name": "Speedcubing & Rubiks Clock Algorithms Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "f1-fantasy-race-strategy-fanatics-hub",
+      "name": "F1 Fantasy & Race Strategy Fanatics Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "TechCrunch Official Channel"
+      ],
+      "total_communities": 64,
+      "git_pushed": true,
+      "websub_ok": true,
+      "indexnow_ok": true,
+      "wayback_ok": false
+    },
+    {
+      "slug": "miniature-painting-warhammer-40k-hub",
+      "name": "Miniature Painting & Warhammer 40k Hobby Hub",
+      "status": "success",
+      "added_count": 1,
+      "fresh_titles": [
+        "Midjourney Official Discord"
+      ],
+      "total_communities": 56,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
@@ -3482,7 +3482,7 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/unrealengine Creators"
+        "Game Dev League Discord"
       ],
       "total_communities": 30,
       "git_pushed": true,
@@ -3496,9 +3496,9 @@
       "status": "success",
       "added_count": 1,
       "fresh_titles": [
-        "r/MechanicalKeyboards Custom Builders"
+        "r/headphones High Fidelity Audio"
       ],
-      "total_communities": 34,
+      "total_communities": 35,
       "git_pushed": true,
       "websub_ok": true,
       "indexnow_ok": true,
