@@ -1,0 +1,110 @@
+name: Deploy Tracker to 20 Vercel Hubs
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy-20-vercel-hubs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Factory Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Vercel CLI
+        run: npm install -g vercel@latest
+
+      - name: Deploy All 20 Vercel Hubs to Production
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          python - << 'EOF'
+          import json, os, shutil, subprocess, sys
+
+          token = (os.environ.get("VERCEL_TOKEN") or "").strip()
+          if not token:
+              print("ERROR: VERCEL_TOKEN secret is empty", flush=True)
+              sys.exit(1)
+
+          with open("niches.json", "r", encoding="utf-8") as f:
+              vercel_hubs = [n for n in json.load(f) if n.get("hosting_platform") == "vercel"]
+
+          print(f"Found {len(vercel_hubs)} Vercel hubs to deploy.", flush=True)
+          os.makedirs("/tmp/vc", exist_ok=True)
+
+          ok_count = 0
+          fail_list = []
+
+          for n in vercel_hubs:
+              slug = n["slug"]
+              dest = f"/tmp/vc/{slug}"
+              if os.path.exists(dest):
+                  shutil.rmtree(dest)
+
+              repo_url = f"https://github.com/jibranpcccc/{slug}.git"
+              cl = subprocess.run(["git", "clone", "--depth", "1", repo_url, dest], capture_output=True, text=True, timeout=60)
+              if cl.returncode != 0:
+                  msg = (cl.stderr or cl.stdout).replace(token, "***").strip()[:200]
+                  print(f"{slug}: FAIL (clone: {msg})", flush=True)
+                  fail_list.append(slug)
+                  continue
+
+              idx_path = os.path.join(dest, "index.html")
+              with open(idx_path, "r", encoding="utf-8", errors="ignore") as hf:
+                  html = hf.read()
+              if "<!-- EMPIRE-OWN-TRACKER -->" not in html:
+                  print(f"{slug}: FAIL (missing EMPIRE-OWN-TRACKER in index.html)", flush=True)
+                  fail_list.append(slug)
+                  continue
+
+              lk = subprocess.run(
+                  ["vercel", "link", "--yes", "--project", slug, "--token", token],
+                  cwd=dest,
+                  capture_output=True,
+                  text=True,
+                  timeout=60,
+              )
+              if lk.returncode != 0:
+                  lk2 = subprocess.run(
+                      ["vercel", "link", "--yes", "--project", slug, "--scope", "team_W2qBCGbBuFkKv7WMmUGVmHSZ", "--token", token],
+                      cwd=dest,
+                      capture_output=True,
+                      text=True,
+                      timeout=60,
+                  )
+                  if lk2.returncode != 0:
+                      msg = (lk2.stderr or lk2.stdout or lk.stderr or lk.stdout).replace(token, "***").strip()[:220]
+                      print(f"{slug}: FAIL (link: {msg})", flush=True)
+                      fail_list.append(slug)
+                      continue
+
+              dp = subprocess.run(
+                  ["vercel", "deploy", "--prod", "--yes", "--token", token],
+                  cwd=dest,
+                  capture_output=True,
+                  text=True,
+                  timeout=180,
+              )
+              if dp.returncode == 0:
+                  ok_count += 1
+                  print(f"{slug}: OK", flush=True)
+              else:
+                  msg = (dp.stderr or dp.stdout).replace(token, "***").strip()[:220]
+                  print(f"{slug}: FAIL (deploy: {msg})", flush=True)
+                  fail_list.append(slug)
+
+          print(f"Summary: {ok_count}/{len(vercel_hubs)} deployed OK, {len(fail_list)} failed.", flush=True)
+          if fail_list:
+              print("Failed slugs:", ", ".join(fail_list), flush=True)
+              sys.exit(1)
+          EOF

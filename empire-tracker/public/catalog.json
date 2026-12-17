@@ -1,0 +1,1752 @@
+[
+  {
+    "slug": "developer-coding-hub",
+    "name": "Developer & Coding Communities Hub",
+    "category": "Software Engineering",
+    "live_url": "https://jibranpcccc.github.io/developer-coding-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "deals-loot-coupons-hub",
+    "name": "Deals, Loot & Coupons Hub",
+    "category": "E-Commerce & Savings",
+    "live_url": "https://jibranpcccc.github.io/deals-loot-coupons-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "scholarships-study-abroad-hub",
+    "name": "Scholarships & Study Abroad Hub",
+    "category": "International Higher Education",
+    "live_url": "https://jibranpcccc.github.io/scholarships-study-abroad-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "remote-work-nomad-hub",
+    "name": "Remote Work & Nomad Communities Hub",
+    "category": "Remote Careers",
+    "live_url": "https://jibranpcccc.github.io/remote-work-nomad-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "ai-prompts-generative-hub",
+    "name": "AI Prompt Engineering & GenAI Hub",
+    "category": "Artificial Intelligence",
+    "live_url": "https://jibranpcccc.github.io/ai-prompts-generative-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "cybersecurity-infosec-hub",
+    "name": "Cybersecurity & Ethical Hacking Hub",
+    "category": "Cybersecurity",
+    "live_url": "https://jibranpcccc.github.io/cybersecurity-infosec-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "devops-cloud-architect-hub",
+    "name": "DevOps & Cloud Architecture Hub",
+    "category": "Cloud & Infrastructure",
+    "live_url": "https://jibranpcccc.github.io/devops-cloud-architect-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "data-science-machine-learning-hub",
+    "name": "Data Science & Deep Learning Hub",
+    "category": "Data Science",
+    "live_url": "https://jibranpcccc.github.io/data-science-machine-learning-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "indie-hackers-micro-saas-hub",
+    "name": "Indie Hackers & Micro-SaaS Hub",
+    "category": "Startups & SaaS",
+    "live_url": "https://jibranpcccc.github.io/indie-hackers-micro-saas-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "game-dev-indie-studios-hub",
+    "name": "Indie Game Developers & Modders Hub",
+    "category": "Game Development",
+    "live_url": "https://jibranpcccc.github.io/game-dev-indie-studios-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "no-code-automation-hub",
+    "name": "No-Code & AI Automation Agency Hub",
+    "category": "Automation",
+    "live_url": "https://no-code-automation-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "rust-systems-engineering-hub",
+    "name": "Rust & Systems Programming Hub",
+    "category": "Systems Programming",
+    "live_url": "https://rust-systems-engineering-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "ios-android-mobile-dev-hub",
+    "name": "Mobile Dev & Flutter Engineers Hub",
+    "category": "Mobile Development",
+    "live_url": "https://jibranpcccc.github.io/ios-android-mobile-dev-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "forex-scalping-signals-hub",
+    "name": "Forex Scalpers & Prop Firm Hub",
+    "category": "Forex Trading",
+    "live_url": "https://forex-scalping-signals-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "crypto-defi-yield-hub",
+    "name": "Crypto DeFi & Yield Farming Hub",
+    "category": "Crypto & Web3",
+    "live_url": "https://crypto-defi-yield-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "options-trading-wealth-hub",
+    "name": "Options Trading & Wheel Strategy Hub",
+    "category": "Stock Market",
+    "live_url": "https://jibranpcccc.github.io/options-trading-wealth-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "fire-personal-finance-hub",
+    "name": "FIRE Movement & Wealth Building Hub",
+    "category": "Personal Finance",
+    "live_url": "https://fire-personal-finance-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "dividend-growth-investing-hub",
+    "name": "Dividend Growth & Passive Income Hub",
+    "category": "Investing",
+    "live_url": "https://jibranpcccc.github.io/dividend-growth-investing-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "real-estate-wholesaling-hub",
+    "name": "Real Estate Wholesaling & BRRRR Hub",
+    "category": "Real Estate",
+    "live_url": "https://jibranpcccc.github.io/real-estate-wholesaling-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "prop-trading-challenge-hub",
+    "name": "Prop Trading Firms & Pass Challenge Hub",
+    "category": "Trading",
+    "live_url": "https://prop-trading-challenge-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "crypto-solana-memecoins-hub",
+    "name": "Solana Ecosystem & Alpha Callers Hub",
+    "category": "Crypto Alpha",
+    "live_url": "https://crypto-solana-memecoins-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "tax-strategies-offshore-hub",
+    "name": "Offshore Banking & Tax Strategy Hub",
+    "category": "Wealth Protection",
+    "live_url": "https://jibranpcccc.github.io/tax-strategies-offshore-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "crypto-airdrop-testnets-hub",
+    "name": "Crypto Testnets & Airdrop Farmers Hub",
+    "category": "Crypto Airdrops",
+    "live_url": "https://crypto-airdrop-testnets-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "ecommerce-amazon-fba-hub",
+    "name": "Amazon FBA & Private Label Hub",
+    "category": "E-Commerce",
+    "live_url": "https://jibranpcccc.github.io/ecommerce-amazon-fba-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "shopify-dropshipping-viral-hub",
+    "name": "Shopify Dropshipping & TikTok Ads Hub",
+    "category": "E-Commerce",
+    "live_url": "https://jibranpcccc.github.io/shopify-dropshipping-viral-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "affiliate-marketing-masters-hub",
+    "name": "Super Affiliates & CPA Networks Hub",
+    "category": "Affiliate Marketing",
+    "live_url": "https://affiliate-marketing-masters-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "seo-growth-hackers-hub",
+    "name": "SEO Masters & Programmatic Growth Hub",
+    "category": "Digital Marketing",
+    "live_url": "https://seo-growth-hackers-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "copywriting-high-ticket-hub",
+    "name": "High-Ticket Copywriting & Sales Letters Hub",
+    "category": "Copywriting",
+    "live_url": "https://jibranpcccc.github.io/copywriting-high-ticket-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "smma-agency-founders-hub",
+    "name": "SMMA & Cold Outreach Agency Hub",
+    "category": "Agency Business",
+    "live_url": "https://smma-agency-founders-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "youtube-automation-creators-hub",
+    "name": "Faceless YouTube & Video AI Hub",
+    "category": "Content Creation",
+    "live_url": "https://youtube-automation-creators-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "podcasting-creator-economy-hub",
+    "name": "Podcasting & Audio Monetization Hub",
+    "category": "Creator Economy",
+    "live_url": "https://jibranpcccc.github.io/podcasting-creator-economy-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "digital-products-notion-hub",
+    "name": "Digital Products & Notion Template Hub",
+    "category": "Digital Products",
+    "live_url": "https://digital-products-notion-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "saas-marketing-b2b-hub",
+    "name": "B2B SaaS Growth & PLG Marketing Hub",
+    "category": "SaaS Marketing",
+    "live_url": "https://saas-marketing-b2b-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "study-in-germany-daadvise-hub",
+    "name": "Study in Germany & DAAD Scholars Hub",
+    "category": "Study Abroad",
+    "live_url": "https://jibranpcccc.github.io/study-in-germany-daadvise-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "usmle-medical-residency-hub",
+    "name": "USMLE & International Medical Grads Hub",
+    "category": "Medical Education",
+    "live_url": "https://usmle-medical-residency-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "ielts-toefl-band8-hub",
+    "name": "IELTS & GRE Band 8 Masterclass Hub",
+    "category": "Test Prep",
+    "live_url": "https://ielts-toefl-band8-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "phd-fellowships-research-hub",
+    "name": "PhD Fellowships & Postdoc Research Hub",
+    "category": "Higher Education",
+    "live_url": "https://jibranpcccc.github.io/phd-fellowships-research-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "study-in-canada-pgwp-hub",
+    "name": "Study in Canada & PGWP Student Hub",
+    "category": "Study Abroad",
+    "live_url": "https://study-in-canada-pgwp-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "law-school-bar-exam-hub",
+    "name": "Law Students & Bar Exam Mastery Hub",
+    "category": "Legal Education",
+    "live_url": "https://law-school-bar-exam-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "aviation-pilot-cadet-hub",
+    "name": "Aviation Students & Pilot Cadets Hub",
+    "category": "Aviation",
+    "live_url": "https://jibranpcccc.github.io/aviation-pilot-cadet-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "architecture-design-masters-hub",
+    "name": "Architecture & Spatial Design Hub",
+    "category": "Design Education",
+    "live_url": "https://architecture-design-masters-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "nursing-nclex-international-hub",
+    "name": "NCLEX-RN & Global Nurses Hub",
+    "category": "Healthcare Education",
+    "live_url": "https://jibranpcccc.github.io/nursing-nclex-international-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "study-in-japan-mext-hub",
+    "name": "Study in Japan & MEXT Scholars Hub",
+    "category": "Study Abroad",
+    "live_url": "https://jibranpcccc.github.io/study-in-japan-mext-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "gta-rp-whitelist-servers-hub",
+    "name": "GTA RP Whitelisted Servers & Gangs Hub",
+    "category": "Gaming",
+    "live_url": "https://gta-rp-whitelist-servers-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "minecraft-smp-builders-hub",
+    "name": "Minecraft SMP & Redstone Builders Hub",
+    "category": "Gaming",
+    "live_url": "https://minecraft-smp-builders-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "valorant-scrims-competitive-hub",
+    "name": "Valorant Scrims & Premier Teams Hub",
+    "category": "Esports",
+    "live_url": "https://jibranpcccc.github.io/valorant-scrims-competitive-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "chess-grandmasters-study-hub",
+    "name": "Competitive Chess & Opening Theory Hub",
+    "category": "Esports & Strategy",
+    "live_url": "https://chess-grandmasters-study-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "sim-racing-rigs-f1-hub",
+    "name": "Sim Racing & F1 League Racers Hub",
+    "category": "Sim Gaming",
+    "live_url": "https://sim-racing-rigs-f1-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "retro-emulation-handhelds-hub",
+    "name": "Retro Emulation & Handheld Gaming Hub",
+    "category": "Retro Tech",
+    "live_url": "https://jibranpcccc.github.io/retro-emulation-handhelds-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "dnd-tabletop-campaigns-hub",
+    "name": "D&D 5e & Tabletop RPG Campaigns Hub",
+    "category": "Tabletop Gaming",
+    "live_url": "https://dnd-tabletop-campaigns-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "speedrunning-glitches-hub",
+    "name": "Speedrunners & Game Glitch Hunters Hub",
+    "category": "Speedrunning",
+    "live_url": "https://speedrunning-glitches-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "cs2-lineups-premier-hub",
+    "name": "Counter-Strike 2 Premier & Smokes Hub",
+    "category": "Esports",
+    "live_url": "https://jibranpcccc.github.io/cs2-lineups-premier-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "vr-gaming-meta-quest-hub",
+    "name": "VR Gaming & Meta Quest Modders Hub",
+    "category": "Virtual Reality",
+    "live_url": "https://vr-gaming-meta-quest-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "travel-hacking-points-hub",
+    "name": "Travel Hacking & Airline Points Hub",
+    "category": "Travel",
+    "live_url": "https://travel-hacking-points-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "biohacking-longevity-hub",
+    "name": "Biohacking & Longevity Protocols Hub",
+    "category": "Health & Longevity",
+    "live_url": "https://jibranpcccc.github.io/biohacking-longevity-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "calisthenics-street-workout-hub",
+    "name": "Calisthenics & Bodyweight Athlete Hub",
+    "category": "Fitness",
+    "live_url": "https://calisthenics-street-workout-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "minimalist-slow-living-hub",
+    "name": "Minimalism & Zero-Waste Lifestyle Hub",
+    "category": "Lifestyle",
+    "live_url": "https://minimalist-slow-living-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "language-exchange-polyglot-hub",
+    "name": "Polyglots & Language Exchange Hub",
+    "category": "Languages",
+    "live_url": "https://jibranpcccc.github.io/language-exchange-polyglot-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "remote-vanlife-overlanding-hub",
+    "name": "Vanlife & Off-Grid Overlanders Hub",
+    "category": "Outdoor Life",
+    "live_url": "https://remote-vanlife-overlanding-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "book-clubs-readers-lounge-hub",
+    "name": "Book Clubs & Deep Reading Collective",
+    "category": "Literature",
+    "live_url": "https://book-clubs-readers-lounge-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "stoicism-ancient-philosophy-hub",
+    "name": "Modern Stoics & Philosophy Collective",
+    "category": "Mindset",
+    "live_url": "https://jibranpcccc.github.io/stoicism-ancient-philosophy-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "mechanical-keyboards-custom-hub",
+    "name": "Custom Mechanical Keyboards & Thock Hub",
+    "category": "Tech Hobby",
+    "live_url": "https://mechanical-keyboards-custom-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "audiophile-high-fidelity-hub",
+    "name": "Audiophiles & Hi-Fi Headphone Hub",
+    "category": "Audio Tech",
+    "live_url": "https://audiophile-high-fidelity-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "ai-agents-autonomous-systems-hub",
+    "name": "Autonomous AI Agents & Multi-Agent Systems Hub",
+    "category": "Artificial Intelligence",
+    "live_url": "https://jibranpcccc.github.io/ai-agents-autonomous-systems-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "solana-defi-developers-hub",
+    "name": "Solana DeFi & Rust Developers Hub",
+    "category": "Web3 & Blockchain",
+    "live_url": "https://solana-defi-developers-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "shopify-dropshipping-growth-hub",
+    "name": "Shopify E-Commerce & Dropshipping Growth Hub",
+    "category": "E-Commerce",
+    "live_url": "https://shopify-dropshipping-growth-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "flutter-crossplatform-mobile-hub",
+    "name": "Flutter & Cross-Platform Mobile Guild",
+    "category": "Mobile Development",
+    "live_url": "https://jibranpcccc.github.io/flutter-crossplatform-mobile-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "nextjs-react-fullstack-hub",
+    "name": "Next.js & Modern React Full-Stack Hub",
+    "category": "Web Development",
+    "live_url": "https://nextjs-react-fullstack-hub.vercel.app/",
+    "hosting_platform": "vercel"
+  },
+  {
+    "slug": "kubernetes-cloud-native-hub",
+    "name": "Kubernetes & Cloud Native Architect Hub",
+    "category": "DevOps & Cloud",
+    "live_url": "https://kubernetes-cloud-native-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "prompt-engineering-mastery-hub",
+    "name": "Prompt Engineering & Context Design Hub",
+    "category": "GenAI & Prompts",
+    "live_url": "https://jibranpcccc.github.io/prompt-engineering-mastery-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "b2b-saas-founders-circle-hub",
+    "name": "B2B SaaS Founders & Bootstrappers Hub",
+    "category": "Startups & SaaS",
+    "live_url": "https://jibranpcccc.github.io/b2b-saas-founders-circle-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "biohacking-longevity-health-hub",
+    "name": "Biohacking, Longevity & Human Optimization Hub",
+    "category": "Health & Longevity",
+    "live_url": "https://biohacking-longevity-health-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "smart-home-homeassistant-hub",
+    "name": "Home Assistant & Local Smart Home Hub",
+    "category": "Smart Home IoT",
+    "live_url": "https://jibranpcccc.github.io/smart-home-homeassistant-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "cyber-threat-intelligence-hub",
+    "name": "Cyber Threat Intelligence & OSINT Collective",
+    "category": "Cybersecurity",
+    "live_url": "https://jibranpcccc.github.io/cyber-threat-intelligence-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "generative-ai-video-creators-hub",
+    "name": "Generative AI Video & Virtual Production Hub",
+    "category": "Creative AI",
+    "live_url": "https://generative-ai-video-creators-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "ethical-hacking-bugbounty-hub",
+    "name": "Bug Bounty & Ethical Hacking Hunters Hub",
+    "category": "InfoSec",
+    "live_url": "https://jibranpcccc.github.io/ethical-hacking-bugbounty-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "prop-firm-forex-traders-hub",
+    "name": "Prop Firm Traders & Forex Alpha Hub",
+    "category": "Forex & Trading",
+    "live_url": "https://jibranpcccc.github.io/prop-firm-forex-traders-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "notion-systems-productivity-hub",
+    "name": "Notion Systems & Second Brain Hub",
+    "category": "Productivity",
+    "live_url": "https://notion-systems-productivity-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "3d-blender-unreal-artists-hub",
+    "name": "Blender 3D & Unreal Engine 5 Guild",
+    "category": "3D & CGI",
+    "live_url": "https://jibranpcccc.github.io/3d-blender-unreal-artists-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "remote-developer-jobs-alpha-hub",
+    "name": "Remote Tech Careers & Global Compensation Hub",
+    "category": "Careers",
+    "live_url": "https://jibranpcccc.github.io/remote-developer-jobs-alpha-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "real-estate-investing-syndicates-hub",
+    "name": "Real Estate Syndication & Cash Flow Hub",
+    "category": "Real Estate",
+    "live_url": "https://real-estate-investing-syndicates-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "youtube-automation-cashcow-hub",
+    "name": "Faceless YouTube Automation & Media Empire Hub",
+    "category": "Content Creation",
+    "live_url": "https://jibranpcccc.github.io/youtube-automation-cashcow-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "digital-nomad-visas-tax-hub",
+    "name": "Digital Nomad Visas & Global Tax Residency Hub",
+    "category": "Nomad Law & Tax",
+    "live_url": "https://jibranpcccc.github.io/digital-nomad-visas-tax-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "fintech-embedded-banking-hub",
+    "name": "Fintech & Embedded Banking Developers Hub",
+    "category": "Fintech",
+    "live_url": "https://fintech-embedded-banking-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "deep-learning-nlp-transformers-hub",
+    "name": "Deep Learning & LLM Research Collective",
+    "category": "Machine Learning",
+    "live_url": "https://jibranpcccc.github.io/deep-learning-nlp-transformers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "freelance-copywriters-guild-hub",
+    "name": "High-Conversion Copywriting & VSL Guild",
+    "category": "Copywriting",
+    "live_url": "https://jibranpcccc.github.io/freelance-copywriters-guild-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "cybersecurity-grc-compliance-hub",
+    "name": "Cybersecurity GRC, SOC2 & ISO 27001 Hub",
+    "category": "Security Governance",
+    "live_url": "https://cybersecurity-grc-compliance-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "rust-systems-performance-hub",
+    "name": "Rust Systems & High-Performance Computing Hub",
+    "category": "Systems Programming",
+    "live_url": "https://jibranpcccc.github.io/rust-systems-performance-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "creative-indie-filmmakers-hub",
+    "name": "Indie Filmmakers & Cinema Gear Hub",
+    "category": "Filmmaking",
+    "live_url": "https://jibranpcccc.github.io/creative-indie-filmmakers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "high-ticket-closing-sales-hub",
+    "name": "High-Ticket B2B Sales & Closing Collective",
+    "category": "B2B Sales",
+    "live_url": "https://high-ticket-closing-sales-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "crypto-yield-farming-staking-hub",
+    "name": "DeFi Yield Farming & Staking Alpha Hub",
+    "category": "DeFi Alpha",
+    "live_url": "https://jibranpcccc.github.io/crypto-yield-farming-staking-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "no-code-bubble-automation-hub",
+    "name": "No-Code Web Apps & Bubble.io Builders Hub",
+    "category": "No-Code",
+    "live_url": "https://jibranpcccc.github.io/no-code-bubble-automation-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "golang-microservices-distributed-hub",
+    "name": "Go Microservices & Distributed Architecture Hub",
+    "category": "Backend Engineering",
+    "live_url": "https://golang-microservices-distributed-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "growth-marketing-hackers-hub",
+    "name": "Growth Marketing & Programmatic SEO Hub",
+    "category": "Growth Marketing",
+    "live_url": "https://jibranpcccc.github.io/growth-marketing-hackers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "ui-ux-design-systems-hub",
+    "name": "Design Systems & Figma Component Hub",
+    "category": "Product Design",
+    "live_url": "https://jibranpcccc.github.io/ui-ux-design-systems-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "sound-design-music-production-hub",
+    "name": "Electronic Music Production & Synthesizer Hub",
+    "category": "Audio Production",
+    "live_url": "https://sound-design-music-production-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "amazon-fba-private-label-hub",
+    "name": "Amazon FBA Private Label & Brand Scaling Hub",
+    "category": "Amazon FBA",
+    "live_url": "https://jibranpcccc.github.io/amazon-fba-private-label-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "personal-finance-fire-movement-hub",
+    "name": "FIRE Movement & Financial Independence Hub",
+    "category": "Personal Finance",
+    "live_url": "https://jibranpcccc.github.io/personal-finance-fire-movement-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "virtual-assistants-agency-hub",
+    "name": "Global Virtual Assistants & Remote Operations Hub",
+    "category": "Operations",
+    "live_url": "https://jibranpcccc.github.io/virtual-assistants-agency-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "podcast-creators-audio-network-hub",
+    "name": "Podcast Creators & Audio Syndication Hub",
+    "category": "Podcasting",
+    "live_url": "https://jibranpcccc.github.io/podcast-creators-audio-network-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "neurotech-brain-computer-interface-hub",
+    "name": "Neurotechnology & Cognitive Enhancement Hub",
+    "category": "Neuroscience & Tech",
+    "live_url": "https://jibranpcccc.github.io/neurotech-brain-computer-interface-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "electric-vehicles-clean-energy-hub",
+    "name": "Clean Energy, Solar & EV Enthusiasts Hub",
+    "category": "Clean Tech",
+    "live_url": "https://electric-vehicles-clean-energy-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "indie-game-marketing-steam-hub",
+    "name": "Steam Indie Game Developers & Marketing Hub",
+    "category": "Game Development",
+    "live_url": "https://jibranpcccc.github.io/indie-game-marketing-steam-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "autonomous-ai-agents-hub",
+    "name": "Autonomous AI Agents Hub",
+    "category": "AI & Automation",
+    "live_url": "https://jibranpcccc.github.io/autonomous-ai-agents-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "algo-trading-quant-hub",
+    "name": "Quantitative Finance & Algo Trading Hub",
+    "category": "Quantitative Trading",
+    "live_url": "https://algo-trading-quant-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "golang-backend-cloud-hub",
+    "name": "Golang Cloud Backend Hub",
+    "category": "Backend Engineering",
+    "live_url": "https://jibranpcccc.github.io/golang-backend-cloud-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "nextjs-fullstack-react-hub",
+    "name": "Next.js & Full-Stack React Hub",
+    "category": "Web Development",
+    "live_url": "https://jibranpcccc.github.io/nextjs-fullstack-react-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "prompt-engineering-tuning-hub",
+    "name": "Prompt Engineering & LLM Tuning Hub",
+    "category": "AI & LLMs",
+    "live_url": "https://prompt-engineering-tuning-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "smart-contract-solidity-hub",
+    "name": "Smart Contract & Solidity Security Hub",
+    "category": "Web3 Security",
+    "live_url": "https://jibranpcccc.github.io/smart-contract-solidity-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "homelab-selfhosted-linux-hub",
+    "name": "HomeLab & Self-Hosted Linux Hub",
+    "category": "Infrastructure & Hardware",
+    "live_url": "https://jibranpcccc.github.io/homelab-selfhosted-linux-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "bug-bounty-pentesting-hub",
+    "name": "Bug Bounty & Penetration Testing Hub",
+    "category": "Cybersecurity",
+    "live_url": "https://bug-bounty-pentesting-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "unreal-engine-5-creators-hub",
+    "name": "Unreal Engine 5 Creators Hub",
+    "category": "Game Development",
+    "live_url": "https://jibranpcccc.github.io/unreal-engine-5-creators-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "unity-6-indie-studios-hub",
+    "name": "Unity 6 Indie Studios Hub",
+    "category": "Game Development",
+    "live_url": "https://jibranpcccc.github.io/unity-6-indie-studios-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "microsaas-bootstrappers-hub",
+    "name": "Micro-SaaS Bootstrappers Hub",
+    "category": "Startups & SaaS",
+    "live_url": "https://microsaas-bootstrappers-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "tiktok-shop-dropshipping-hub",
+    "name": "Dropshipping & TikTok Shop Hub",
+    "category": "E-Commerce",
+    "live_url": "https://jibranpcccc.github.io/tiktok-shop-dropshipping-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "notion-templates-productivity-hub",
+    "name": "Notion Systems & Productivity Hub",
+    "category": "Productivity",
+    "live_url": "https://jibranpcccc.github.io/notion-templates-productivity-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "biohacking-longevity-protocols-hub",
+    "name": "Biohacking & Longevity Protocols Hub",
+    "category": "Health & Longevity",
+    "live_url": "https://biohacking-longevity-protocols-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "high-yield-treasury-wealth-hub",
+    "name": "High-Yield Cash & Treasury Bills Hub",
+    "category": "Personal Finance",
+    "live_url": "https://jibranpcccc.github.io/high-yield-treasury-wealth-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "remote-tech-careers-salary-hub",
+    "name": "Remote Tech Career & Salary Hub",
+    "category": "Tech Careers",
+    "live_url": "https://jibranpcccc.github.io/remote-tech-careers-salary-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "postgresql-high-scale-db-hub",
+    "name": "PostgreSQL & High-Scale Database Hub",
+    "category": "Databases",
+    "live_url": "https://postgresql-high-scale-db-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "flutter-multiplatform-engineers-hub",
+    "name": "Flutter & Multi-Platform Engineers Hub",
+    "category": "Mobile Dev",
+    "live_url": "https://jibranpcccc.github.io/flutter-multiplatform-engineers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "generative-ai-art-midjourney-hub",
+    "name": "Generative AI Art & Midjourney Hub",
+    "category": "AI Art & Design",
+    "live_url": "https://jibranpcccc.github.io/generative-ai-art-midjourney-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "vue-nuxt-fullstack-hub",
+    "name": "Vue 3 & Nuxt Fullstack Hub",
+    "category": "Frontend Engineering",
+    "live_url": "https://vue-nuxt-fullstack-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "swift-swiftui-ios-architects-hub",
+    "name": "Swift & SwiftUI iOS Architects Hub",
+    "category": "iOS Development",
+    "live_url": "https://jibranpcccc.github.io/swift-swiftui-ios-architects-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "pytorch-deep-learning-research-hub",
+    "name": "Deep Learning & PyTorch Researchers Hub",
+    "category": "Machine Learning",
+    "live_url": "https://jibranpcccc.github.io/pytorch-deep-learning-research-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "sre-incident-response-devops-hub",
+    "name": "DevOps SRE & Incident Response Hub",
+    "category": "DevOps & SRE",
+    "live_url": "https://sre-incident-response-devops-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "technical-writing-api-docs-hub",
+    "name": "Technical Writing & API Docs Hub",
+    "category": "Content & Documentation",
+    "live_url": "https://jibranpcccc.github.io/technical-writing-api-docs-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "solopreneur-email-marketing-hub",
+    "name": "Solopreneur Email Marketing Hub",
+    "category": "Digital Marketing",
+    "live_url": "https://jibranpcccc.github.io/solopreneur-email-marketing-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "real-estate-syndications-hub",
+    "name": "Real Estate Syndications Hub",
+    "category": "Real Estate Investing",
+    "live_url": "https://real-estate-syndications-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "b2b-saas-sales-outreach-hub",
+    "name": "B2B SaaS Sales & Cold Outreach Hub",
+    "category": "Sales & Growth",
+    "live_url": "https://jibranpcccc.github.io/b2b-saas-sales-outreach-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "blender-3d-modeling-animation-hub",
+    "name": "Blender 3D Modeling & Animation Hub",
+    "category": "3D & VFX",
+    "live_url": "https://jibranpcccc.github.io/blender-3d-modeling-animation-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "music-production-audio-engineering-hub",
+    "name": "Audio Engineering & Music Production Hub",
+    "category": "Audio & Music",
+    "live_url": "https://music-production-audio-engineering-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "private-equity-ma-dealmakers-hub",
+    "name": "Private Equity & M&A Dealmakers Hub",
+    "category": "Finance & M&A",
+    "live_url": "https://jibranpcccc.github.io/private-equity-ma-dealmakers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "affiliate-marketing-niche-sites-hub",
+    "name": "Affiliate Marketing & Niche Sites Hub",
+    "category": "SEO & Marketing",
+    "live_url": "https://jibranpcccc.github.io/affiliate-marketing-niche-sites-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "zk-proofs-cryptography-hub",
+    "name": "Zero-Knowledge Proofs & Cryptography Hub",
+    "category": "Web3 & Math",
+    "live_url": "https://zk-proofs-cryptography-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "embedded-iot-hardware-hub",
+    "name": "Embedded Systems & IoT Hardware Hub",
+    "category": "Hardware & Firmware",
+    "live_url": "https://jibranpcccc.github.io/embedded-iot-hardware-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "data-engineering-apache-spark-hub",
+    "name": "Data Engineering & Apache Spark Hub",
+    "category": "Big Data",
+    "live_url": "https://jibranpcccc.github.io/data-engineering-apache-spark-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "product-management-growth-hacks-hub",
+    "name": "Product Management & Growth Hacks Hub",
+    "category": "Product Leadership",
+    "live_url": "https://product-management-growth-hacks-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "venture-capital-angel-syndicate-hub",
+    "name": "Venture Capital & Angel Syndicate Hub",
+    "category": "Venture Capital",
+    "live_url": "https://jibranpcccc.github.io/venture-capital-angel-syndicate-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "pkm-obsidian-second-brain-hub",
+    "name": "Personal Knowledge Management Hub",
+    "category": "Knowledge & Notes",
+    "live_url": "https://jibranpcccc.github.io/pkm-obsidian-second-brain-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "clean-architecture-ddd-hub",
+    "name": "Clean Architecture & Domain Driven Design Hub",
+    "category": "Software Architecture",
+    "live_url": "https://clean-architecture-ddd-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "docker-containers-devops-hub",
+    "name": "Docker & Container Orchestration Hub",
+    "category": "DevOps & Containers",
+    "live_url": "https://jibranpcccc.github.io/docker-containers-devops-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "digital-forensics-incident-hub",
+    "name": "Cybersecurity Incident Forensics Hub",
+    "category": "Cybersecurity",
+    "live_url": "https://jibranpcccc.github.io/digital-forensics-incident-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "typescript-nodejs-architects-hub",
+    "name": "TypeScript & Node.js Architects Hub",
+    "category": "Web Development",
+    "live_url": "https://typescript-nodejs-architects-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "langchain-llamaindex-ai-hub",
+    "name": "LangChain & LlamaIndex AI Developers Hub",
+    "category": "AI Engineering",
+    "live_url": "https://jibranpcccc.github.io/langchain-llamaindex-ai-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "futures-commodities-alpha-hub",
+    "name": "Commodity & Futures Trading Alpha Hub",
+    "category": "Commodities & Futures",
+    "live_url": "https://jibranpcccc.github.io/futures-commodities-alpha-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "real-estate-deal-flow-hub",
+    "name": "Real Estate Syndication & Deal Flow Hub",
+    "category": "Real Estate",
+    "live_url": "https://real-estate-deal-flow-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "saas-landing-page-cro-hub",
+    "name": "SaaS Landing Page CRO & Design Hub",
+    "category": "Design & Conversion",
+    "live_url": "https://jibranpcccc.github.io/saas-landing-page-cro-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "robotics-ros2-engineers-hub",
+    "name": "Robotics & ROS 2 Engineers Hub",
+    "category": "Robotics & Hardware",
+    "live_url": "https://jibranpcccc.github.io/robotics-ros2-engineers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "fintech-payment-gateways-hub",
+    "name": "Fintech & Payment Gateway Engineers Hub",
+    "category": "Fintech Engineering",
+    "live_url": "https://fintech-payment-gateways-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "shopify-developers-theme-hub",
+    "name": "Shopify App & Theme Developers Hub",
+    "category": "E-Commerce Tech",
+    "live_url": "https://jibranpcccc.github.io/shopify-developers-theme-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "game-audio-sound-design-hub",
+    "name": "Game Audio & Interactive Sound Design Hub",
+    "category": "Game Audio",
+    "live_url": "https://jibranpcccc.github.io/game-audio-sound-design-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "vulnerability-research-0day-hub",
+    "name": "Vulnerability Research & 0-Day Alpha Hub",
+    "category": "Security Research",
+    "live_url": "https://vulnerability-research-0day-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "web-scraping-automation-hub",
+    "name": "Web Scraping & Headless Automation Hub",
+    "category": "Automation & Data",
+    "live_url": "https://jibranpcccc.github.io/web-scraping-automation-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "creator-economy-influencers-hub",
+    "name": "Micro-Influencer & Creator Economy Hub",
+    "category": "Creator Growth",
+    "live_url": "https://jibranpcccc.github.io/creator-economy-influencers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "cloud-security-iam-guard-hub",
+    "name": "Zero-Day Cloud Security & IAM Hub",
+    "category": "Cloud Security",
+    "live_url": "https://cloud-security-iam-guard-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "high-performance-cpp-hub",
+    "name": "High-Performance C++ & Game Engines Hub",
+    "category": "Systems & Gaming",
+    "live_url": "https://jibranpcccc.github.io/high-performance-cpp-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "graphql-federation-gateways-hub",
+    "name": "GraphQL & API Gateway Federation Hub",
+    "category": "API Architecture",
+    "live_url": "https://jibranpcccc.github.io/graphql-federation-gateways-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "local-llms-selfhosted-ai-hub",
+    "name": "Local LLMs & Self-Hosted AI Hub",
+    "category": "Artificial Intelligence",
+    "live_url": "https://local-llms-selfhosted-ai-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "computer-vision-yolo-engineers-hub",
+    "name": "Computer Vision & YOLO Engineers Hub",
+    "category": "Computer Vision",
+    "live_url": "https://jibranpcccc.github.io/computer-vision-yolo-engineers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "rag-vector-database-architects-hub",
+    "name": "RAG & Vector Database Architects Hub",
+    "category": "AI Architecture",
+    "live_url": "https://jibranpcccc.github.io/rag-vector-database-architects-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "ai-voice-synthesis-cloning-hub",
+    "name": "AI Voice Synthesis & Cloning Hub",
+    "category": "Audio AI",
+    "live_url": "https://ai-voice-synthesis-cloning-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "autonomous-robotics-slam-hub",
+    "name": "Autonomous Robotics & SLAM Hub",
+    "category": "Robotics",
+    "live_url": "https://jibranpcccc.github.io/autonomous-robotics-slam-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "synthetic-data-model-evaluation-hub",
+    "name": "Synthetic Data & Model Evaluation Hub",
+    "category": "AI Evaluation",
+    "live_url": "https://jibranpcccc.github.io/synthetic-data-model-evaluation-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "kubernetes-operators-cloud-native-hub",
+    "name": "Kubernetes Operators & Cloud Native Hub",
+    "category": "Cloud & DevOps",
+    "live_url": "https://kubernetes-operators-cloud-native-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "kafka-event-driven-streaming-hub",
+    "name": "Kafka & Event-Driven Streaming Hub",
+    "category": "Data Engineering",
+    "live_url": "https://jibranpcccc.github.io/kafka-event-driven-streaming-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "rust-embedded-microcontrollers-hub",
+    "name": "Rust Embedded & Microcontrollers Hub",
+    "category": "Embedded Systems",
+    "live_url": "https://jibranpcccc.github.io/rust-embedded-microcontrollers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "wasm-webassembly-systems-hub",
+    "name": "WASM & WebAssembly Systems Hub",
+    "category": "Systems Programming",
+    "live_url": "https://jibranpcccc.github.io/wasm-webassembly-systems-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "nextgen-frontend-webgl-3d-hub",
+    "name": "Next-Gen Frontend & WebGL 3D Hub",
+    "category": "Frontend Engineering",
+    "live_url": "https://jibranpcccc.github.io/nextgen-frontend-webgl-3d-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "graphql-subgraphs-apollo-federation-hub",
+    "name": "GraphQL Subgraphs & Apollo Federation Hub",
+    "category": "API Architecture",
+    "live_url": "https://jibranpcccc.github.io/graphql-subgraphs-apollo-federation-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "devsecops-cicd-security-hub",
+    "name": "DevSecOps & CI/CD Security Hub",
+    "category": "Cybersecurity",
+    "live_url": "https://devsecops-cicd-security-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "reverse-engineering-malware-analysis-hub",
+    "name": "Reverse Engineering & Malware Analysis Hub",
+    "category": "Cybersecurity",
+    "live_url": "https://jibranpcccc.github.io/reverse-engineering-malware-analysis-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "quantum-computing-qiskit-hub",
+    "name": "Quantum Computing & Qiskit Hub",
+    "category": "Deep Tech",
+    "live_url": "https://jibranpcccc.github.io/quantum-computing-qiskit-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "quant-finance-algorithmic-execution-hub",
+    "name": "Quantitative Finance & Algorithmic Execution Hub",
+    "category": "Quant Trading",
+    "live_url": "https://quant-finance-algorithmic-execution-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "futures-daytrading-volume-profile-hub",
+    "name": "Futures Daytrading & Volume Profile Hub",
+    "category": "Futures Trading",
+    "live_url": "https://jibranpcccc.github.io/futures-daytrading-volume-profile-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "commercial-real-estate-syndication-hub",
+    "name": "Commercial Real Estate Syndication Hub",
+    "category": "Commercial Real Estate",
+    "live_url": "https://jibranpcccc.github.io/commercial-real-estate-syndication-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "high-yield-bond-fixed-income-guild",
+    "name": "High-Yield Bond & Fixed Income Guild",
+    "category": "Fixed Income",
+    "live_url": "https://jibranpcccc.github.io/high-yield-bond-fixed-income-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "crypto-layer2-rollups-alpha-hub",
+    "name": "Crypto Layer-2 & Rollups Alpha Hub",
+    "category": "Crypto & Web3",
+    "live_url": "https://jibranpcccc.github.io/crypto-layer2-rollups-alpha-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "defi-liquidity-dex-arbitrage-hub",
+    "name": "DeFi Liquidity Providing & DEX Arbitrage Hub",
+    "category": "DeFi",
+    "live_url": "https://jibranpcccc.github.io/defi-liquidity-dex-arbitrage-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "microcap-value-deep-fundamentals-hub",
+    "name": "Micro-Cap Value & Deep Fundamental Investors Hub",
+    "category": "Value Investing",
+    "live_url": "https://microcap-value-deep-fundamentals-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "private-banking-family-office-wealth-hub",
+    "name": "Private Banking & Family Office Wealth Hub",
+    "category": "Wealth Management",
+    "live_url": "https://jibranpcccc.github.io/private-banking-family-office-wealth-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "angel-investors-micro-venture-syndicate-hub",
+    "name": "Angel Investors & Micro-Venture Syndicate Hub",
+    "category": "Venture Capital",
+    "live_url": "https://jibranpcccc.github.io/angel-investors-micro-venture-syndicate-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "precious-metals-macro-hedge-guild",
+    "name": "Precious Metals & Macro Hedge Guild",
+    "category": "Commodities",
+    "live_url": "https://jibranpcccc.github.io/precious-metals-macro-hedge-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "short-selling-activist-research-hub",
+    "name": "Short Selling & Activist Research Hub",
+    "category": "Market Research",
+    "live_url": "https://jibranpcccc.github.io/short-selling-activist-research-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "bogleheads-passive-indexing-guild",
+    "name": "Bogleheads Passive Indexing Guild",
+    "category": "Passive Investing",
+    "live_url": "https://jibranpcccc.github.io/bogleheads-passive-indexing-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "real-estate-notes-tax-lien-investing-hub",
+    "name": "Real Estate Notes & Tax Lien Investing Hub",
+    "category": "Alternative Investing",
+    "live_url": "https://jibranpcccc.github.io/real-estate-notes-tax-lien-investing-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "startup-secondary-shares-liquidity-hub",
+    "name": "Startup Secondary Shares & Liquidity Hub",
+    "category": "Private Equity",
+    "live_url": "https://jibranpcccc.github.io/startup-secondary-shares-liquidity-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "global-macro-central-bank-watchers-hub",
+    "name": "Global Macro & Central Bank Watchers Hub",
+    "category": "Global Macro",
+    "live_url": "https://jibranpcccc.github.io/global-macro-central-bank-watchers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "shopify-app-developers-ecosystem-hub",
+    "name": "Shopify App Developers & Ecosystem Hub",
+    "category": "E-Commerce Tech",
+    "live_url": "https://shopify-app-developers-ecosystem-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "tiktok-shop-creators-affiliate-arbitrage-hub",
+    "name": "TikTok Shop Creators & Affiliate Arbitrage Hub",
+    "category": "Social Commerce",
+    "live_url": "https://jibranpcccc.github.io/tiktok-shop-creators-affiliate-arbitrage-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "b2b-cold-email-leadgen-alpha-hub",
+    "name": "B2B Cold Email & Lead Generation Alpha Hub",
+    "category": "Outbound Sales",
+    "live_url": "https://jibranpcccc.github.io/b2b-cold-email-leadgen-alpha-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "google-ads-ppc-search-arbitrage-hub",
+    "name": "Google Ads & PPC Search Arbitrage Hub",
+    "category": "Paid Advertising",
+    "live_url": "https://google-ads-ppc-search-arbitrage-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "cro-ab-testing-experimentation-guild",
+    "name": "Conversion Rate Optimization & A/B Testing Guild",
+    "category": "Growth Marketing",
+    "live_url": "https://jibranpcccc.github.io/cro-ab-testing-experimentation-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "programmatic-seo-scaled-publishing-hub",
+    "name": "Programmatic SEO & Scaled Publishing Hub",
+    "category": "SEO & GEO",
+    "live_url": "https://jibranpcccc.github.io/programmatic-seo-scaled-publishing-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "high-ticket-b2b-sales-closers-guild",
+    "name": "High-Ticket B2B Sales Closers Guild",
+    "category": "Sales",
+    "live_url": "https://jibranpcccc.github.io/high-ticket-b2b-sales-closers-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "klaviyo-email-automation-retention-hub",
+    "name": "Klaviyo Email Automation & Retention Hub",
+    "category": "Email Marketing",
+    "live_url": "https://jibranpcccc.github.io/klaviyo-email-automation-retention-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "print-on-demand-etsy-scale-hub",
+    "name": "Print on Demand & Etsy Scale Hub",
+    "category": "Digital Commerce",
+    "live_url": "https://jibranpcccc.github.io/print-on-demand-etsy-scale-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "creator-brand-sponsorships-agency-hub",
+    "name": "Creator Brand Sponsorships & Agency Hub",
+    "category": "Creator Economy",
+    "live_url": "https://jibranpcccc.github.io/creator-brand-sponsorships-agency-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "amazon-wholesale-fba-distributors-guild",
+    "name": "Amazon Wholesale & FBA Distributors Guild",
+    "category": "E-Commerce",
+    "live_url": "https://jibranpcccc.github.io/amazon-wholesale-fba-distributors-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "substack-writers-paid-newsletter-growth-hub",
+    "name": "Substack Writers & Paid Newsletter Growth Hub",
+    "category": "Publishing",
+    "live_url": "https://jibranpcccc.github.io/substack-writers-paid-newsletter-growth-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "local-lead-gen-pay-per-call-hub",
+    "name": "Local Lead Gen & Pay-Per-Call Agency Hub",
+    "category": "Local Agency",
+    "live_url": "https://local-lead-gen-pay-per-call-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "digital-product-flipping-empire-flippers-hub",
+    "name": "Digital Product Flipping & Empire Flippers Hub",
+    "category": "M&A",
+    "live_url": "https://jibranpcccc.github.io/digital-product-flipping-empire-flippers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "saas-customer-success-churn-reduction-hub",
+    "name": "SaaS Customer Success & Churn Reduction Hub",
+    "category": "SaaS Operations",
+    "live_url": "https://jibranpcccc.github.io/saas-customer-success-churn-reduction-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "study-in-australia-post-study-work-visas-hub",
+    "name": "Study in Australia & Post-Study Work Visas Hub",
+    "category": "Study Abroad",
+    "live_url": "https://study-in-australia-post-study-work-visas-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "study-in-uk-chevening-scholars-hub",
+    "name": "Study in UK & Chevening Scholars Hub",
+    "category": "Study Abroad",
+    "live_url": "https://jibranpcccc.github.io/study-in-uk-chevening-scholars-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "us-h1b-o1-extraordinary-ability-visa-guild",
+    "name": "US H1B & O1 Extraordinary Ability Visa Guild",
+    "category": "Immigration & Careers",
+    "live_url": "https://jibranpcccc.github.io/us-h1b-o1-extraordinary-ability-visa-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "spain-portugal-digital-nomad-visas-hub",
+    "name": "Spain & Portugal Digital Nomad Visas Hub",
+    "category": "Nomad Visas",
+    "live_url": "https://spain-portugal-digital-nomad-visas-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "dubai-freelancer-visa-uae-tax-residency-hub",
+    "name": "Dubai Freelancer Visa & UAE Tax Residency Hub",
+    "category": "Tax Residency",
+    "live_url": "https://jibranpcccc.github.io/dubai-freelancer-visa-uae-tax-residency-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "cfa-exam-level-1-3-candidates-guild",
+    "name": "CFA Exam Level 1-3 Candidates Guild",
+    "category": "Finance Licensing",
+    "live_url": "https://jibranpcccc.github.io/cfa-exam-level-1-3-candidates-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "pmp-agile-certified-project-managers-hub",
+    "name": "PMP & Agile Certified Project Managers Hub",
+    "category": "Professional Certification",
+    "live_url": "https://pmp-agile-certified-project-managers-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "aws-certified-solutions-architects-guild",
+    "name": "AWS Certified Solutions Architects Guild",
+    "category": "Tech Certification",
+    "live_url": "https://jibranpcccc.github.io/aws-certified-solutions-architects-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "comptia-security-plus-cyber-careers-hub",
+    "name": "CompTIA Security+ & Cyber Career Starters Hub",
+    "category": "Cyber Certification",
+    "live_url": "https://jibranpcccc.github.io/comptia-security-plus-cyber-careers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "mcat-exam-strategy-med-school-admissions-hub",
+    "name": "MCAT Exam Strategy & Med School Admissions Hub",
+    "category": "Medical Education",
+    "live_url": "https://mcat-exam-strategy-med-school-admissions-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "erasmus-mundus-joint-masters-scholars-hub",
+    "name": "Erasmus Mundus Joint Masters Scholars Hub",
+    "category": "Scholarships",
+    "live_url": "https://jibranpcccc.github.io/erasmus-mundus-joint-masters-scholars-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "fulbright-foreign-student-program-hub",
+    "name": "Fulbright Foreign Student Program Hub",
+    "category": "Scholarships",
+    "live_url": "https://jibranpcccc.github.io/fulbright-foreign-student-program-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "german-language-b2-c1-testdaf-prep-hub",
+    "name": "German Language B2-C1 TestDaF Preparation Hub",
+    "category": "Language Learning",
+    "live_url": "https://german-language-b2-c1-testdaf-prep-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "japanese-jlpt-n1-n3-grammar-kanji-hub",
+    "name": "Japanese JLPT N1-N3 Grammar & Kanji Hub",
+    "category": "Language Learning",
+    "live_url": "https://jibranpcccc.github.io/japanese-jlpt-n1-n3-grammar-kanji-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "foreign-service-officer-diplomacy-career-hub",
+    "name": "Foreign Service Officer & Diplomacy Career Hub",
+    "category": "Public Policy",
+    "live_url": "https://jibranpcccc.github.io/foreign-service-officer-diplomacy-career-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "ue5-virtual-production-cinematics-hub",
+    "name": "Unreal Engine 5 Virtual Production & Cinematics Hub",
+    "category": "3D & VFX",
+    "live_url": "https://ue5-virtual-production-cinematics-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "blender-geometry-nodes-procedural-art-hub",
+    "name": "Blender Geometry Nodes & Procedural Art Hub",
+    "category": "3D Modeling",
+    "live_url": "https://jibranpcccc.github.io/blender-geometry-nodes-procedural-art-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "houdini-fx-particle-dynamics-masterminds",
+    "name": "Houdini FX & Particle Dynamics Masterminds",
+    "category": "VFX Simulation",
+    "live_url": "https://jibranpcccc.github.io/houdini-fx-particle-dynamics-masterminds/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "substance-3d-material-texture-artists-hub",
+    "name": "Substance 3D Material & Texture Artists Hub",
+    "category": "Texture Art",
+    "live_url": "https://substance-3d-material-texture-artists-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "zbrush-digital-sculpting-character-art-hub",
+    "name": "ZBrush Digital Sculpting & Character Art Hub",
+    "category": "Digital Sculpting",
+    "live_url": "https://jibranpcccc.github.io/zbrush-digital-sculpting-character-art-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "ableton-live-electronic-music-producers-hub",
+    "name": "Ableton Live Electronic Music Producers Hub",
+    "category": "Music Production",
+    "live_url": "https://jibranpcccc.github.io/ableton-live-electronic-music-producers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "fl-studio-beatmakers-trap-producers-guild",
+    "name": "FL Studio Beatmakers & Trap Producers Guild",
+    "category": "Beatmaking",
+    "live_url": "https://fl-studio-beatmakers-trap-producers-guild.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "game-audio-sound-design-wwise-fmod-hub",
+    "name": "Game Audio Sound Design & Wwise / FMOD Hub",
+    "category": "Game Audio",
+    "live_url": "https://jibranpcccc.github.io/game-audio-sound-design-wwise-fmod-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "cinema-4d-octane-motion-designers-hub",
+    "name": "Cinema 4D & Octane Render Motion Designers Hub",
+    "category": "Motion Graphics",
+    "live_url": "https://jibranpcccc.github.io/cinema-4d-octane-motion-designers-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "color-grading-davinci-resolve-studio-hub",
+    "name": "Color Grading & DaVinci Resolve Studio Hub",
+    "category": "Video Post-Production",
+    "live_url": "https://color-grading-davinci-resolve-studio-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "figma-design-systems-ui-architects-hub",
+    "name": "Figma Design System Leaders & UI Architects Hub",
+    "category": "Product Design",
+    "live_url": "https://jibranpcccc.github.io/figma-design-systems-ui-architects-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "font-designers-kinetic-typography-guild",
+    "name": "Font Designers & Kinetic Typography Guild",
+    "category": "Typography",
+    "live_url": "https://jibranpcccc.github.io/font-designers-kinetic-typography-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "graphic-designers-brand-identity-hub",
+    "name": "Graphic Designers & Visual Brand Identity Hub",
+    "category": "Brand Design",
+    "live_url": "https://graphic-designers-brand-identity-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "generative-music-modular-eurorack-hub",
+    "name": "Generative Music & Modular Eurorack Synthesizers Hub",
+    "category": "Synthesizers",
+    "live_url": "https://jibranpcccc.github.io/generative-music-modular-eurorack-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "concept-artists-worldbuilders-collective",
+    "name": "Concept Artists & Worldbuilders Collective",
+    "category": "Concept Art",
+    "live_url": "https://jibranpcccc.github.io/concept-artists-worldbuilders-collective/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "stop-motion-animation-puppet-fabrication-guild",
+    "name": "Stop Motion Animation & Puppet Fabrication Guild",
+    "category": "Animation",
+    "live_url": "https://stop-motion-animation-puppet-fabrication-guild.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "apex-legends-ranked-competitive-scrims-hub",
+    "name": "Apex Legends Ranked & Competitive Scrims Hub",
+    "category": "Esports",
+    "live_url": "https://jibranpcccc.github.io/apex-legends-ranked-competitive-scrims-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "league-of-legends-clash-meta-hub",
+    "name": "League of Legends Tier 1 Clash & Meta Hub",
+    "category": "Esports",
+    "live_url": "https://jibranpcccc.github.io/league-of-legends-clash-meta-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "rocket-league-competitive-mechanics-hub",
+    "name": "Rocket League Competitive Mechanics & Scrims Hub",
+    "category": "Esports",
+    "live_url": "https://rocket-league-competitive-mechanics-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "fighting-game-community-frame-data-guild",
+    "name": "Fighting Game Community & Frame Data Guild",
+    "category": "FGC",
+    "live_url": "https://jibranpcccc.github.io/fighting-game-community-frame-data-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "osrs-ironmen-raids-guild",
+    "name": "Old School RuneScape Ironmen & Raids Guild",
+    "category": "MMORPG",
+    "live_url": "https://jibranpcccc.github.io/osrs-ironmen-raids-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "wow-mythic-plus-mythic-raiding-hub",
+    "name": "World of Warcraft Mythic+ & Mythic Raiding Hub",
+    "category": "MMORPG",
+    "live_url": "https://wow-mythic-plus-mythic-raiding-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "custom-pc-watercooling-overclocking-guild",
+    "name": "Custom PC Watercooling & Overclocking Guild",
+    "category": "PC Hardware",
+    "live_url": "https://jibranpcccc.github.io/custom-pc-watercooling-overclocking-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "sff-small-form-factor-pc-builders-hub",
+    "name": "SFF Small Form Factor PC Builders Hub",
+    "category": "PC Hardware",
+    "live_url": "https://jibranpcccc.github.io/sff-small-form-factor-pc-builders-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "flight-simulator-cockpit-builders-hub",
+    "name": "TrackIR & Flight Simulator Cockpit Builders Hub",
+    "category": "Flight Simulation",
+    "live_url": "https://flight-simulator-cockpit-builders-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "homelab-proxmox-truenas-storage-guild",
+    "name": "Homelab Proxmox & TrueNAS Storage Guild",
+    "category": "Homelab",
+    "live_url": "https://jibranpcccc.github.io/homelab-proxmox-truenas-storage-guild/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "retro-arcade-machine-restoration-hub",
+    "name": "Retro Arcade Machine Restoration Hub",
+    "category": "Arcade Tech",
+    "live_url": "https://jibranpcccc.github.io/retro-arcade-machine-restoration-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "speedcubing-algorithms-hub",
+    "name": "Speedcubing & Rubiks Clock Algorithms Hub",
+    "category": "Mind Sports",
+    "live_url": "https://speedcubing-algorithms-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "f1-fantasy-race-strategy-fanatics-hub",
+    "name": "F1 Fantasy & Race Strategy Fanatics Hub",
+    "category": "Motorsport",
+    "live_url": "https://jibranpcccc.github.io/f1-fantasy-race-strategy-fanatics-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "miniature-painting-warhammer-40k-hub",
+    "name": "Miniature Painting & Warhammer 40k Hobby Hub",
+    "category": "Tabletop Hobby",
+    "live_url": "https://jibranpcccc.github.io/miniature-painting-warhammer-40k-hub/",
+    "hosting_platform": "github_pages"
+  },
+  {
+    "slug": "board-game-geeks-strategy-masterminds-hub",
+    "name": "Board Game Geeks & Strategy Masterminds Hub",
+    "category": "Tabletop Games",
+    "live_url": "https://board-game-geeks-strategy-masterminds-hub.netlify.app/",
+    "hosting_platform": "netlify"
+  },
+  {
+    "slug": "custom-iems-portable-audiophile-rigs-hub",
+    "name": "Custom IEMs & Portable Audiophile Rigs Hub",
+    "category": "Audiophile",
+    "live_url": "https://jibranpcccc.github.io/custom-iems-portable-audiophile-rigs-hub/",
+    "hosting_platform": "github_pages"
+  }
+]

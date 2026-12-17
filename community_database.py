@@ -3189,10 +3189,12 @@ def find_matching_category(niche_name: str, niche_topics: str) -> str:
     
     return "general_tech"
 
-def get_verified_communities_for_niche(niche_name: str, niche_topics: str, count: int = 30):
+def get_verified_communities_for_niche(niche_name: str, niche_topics: str, count: int = 30, strict: bool = False):
     """Retrieves up to count verified real communities matching the niche."""
     cat = find_matching_category(niche_name, niche_topics)
     pool = list(VERIFIED_COMMUNITIES_DATABASE.get(cat, []))
+    if strict:
+        return pool[:count]
     
     # Enrich with related categories to guarantee at least 30 diverse, real communities
     related = RELATED_CATEGORIES.get(cat, ["general_tech", "coding"])

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Empire Traffic Command Center</title>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0f1623;
+      --surface-2: #151e30;
+      --border: #233048;
+      --text: #e6edf7;
+      --muted: #8b9bb4;
+      --accent: #38bdf8;
+      --green: #10b981;
+      --purple: #a855f7;
+      --amber: #f59e0b;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .wrap { max-width: 1380px; margin: 0 auto; padding: 20px; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0; font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; }
+    .sub { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button, select, input {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.85rem;
+    }
+    button { cursor: pointer; font-weight: 600; transition: 0.15s border-color, 0.15s background; }
+    button:hover { border-color: var(--accent); background: var(--surface-2); }
+    button.primary { background: rgba(56, 189, 248, 0.14); border-color: var(--accent); color: var(--accent); }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin: 18px 0;
+    }
+    .kpi {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+    }
+    .kpi .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi .val { font-size: 1.65rem; font-weight: 800; margin-top: 4px; }
+    .kpi .hint { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tab { padding: 6px 11px; font-size: 0.8rem; border-radius: 999px; }
+    .tab.active { background: var(--accent); color: #04101a; border-color: var(--accent); }
+    .search-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    input[type="search"] { min-width: 240px; }
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); background: var(--surface-2); }
+    tr.site-row { cursor: pointer; }
+    tr.site-row:hover { background: rgba(56, 189, 248, 0.06); }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+    }
+    .b-gh { color: #93c5fd; border-color: rgba(147,197,253,0.3); }
+    .b-net { color: #5eead4; border-color: rgba(94,234,212,0.3); }
+    .b-vc { color: #e2e8f0; border-color: rgba(226,232,240,0.3); }
+    .b-live { color: var(--green); border-color: rgba(16,185,129,0.35); background: rgba(16,185,129,0.08); }
+    .b-zero { color: var(--muted); }
+    .b-ai { color: var(--purple); border-color: rgba(168,85,247,0.35); background: rgba(168,85,247,0.08); }
+    .site-link { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .site-link:hover { text-decoration: underline; }
+    .drawer {
+      background: #0b111d;
+      padding: 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      white-space: normal;
+    }
+    .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px; }
+    .panel h4 { margin: 0 0 8px 0; font-size: 0.8rem; color: var(--muted); text-transform: uppercase; }
+    .kv { display: flex; justify-content: space-between; font-size: 0.8rem; padding: 3px 0; border-bottom: 1px dashed rgba(255,255,255,0.06); gap: 8px; }
+    .kv span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .auth-box {
+      max-width: 460px;
+      margin: 80px auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .auth-box h2 { margin: 0 0 8px 0; font-size: 1.15rem; }
+    .auth-box input { width: 100%; margin: 12px 0; }
+    .err { color: var(--red); font-size: 0.84rem; margin-top: 8px; }
+    .muted { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div id="authScreen" class="auth-box" style="display:none;">
+    <h2>Empire Traffic Command Center</h2>
+    <div class="sub">Enter your private stats key once (it will be saved in this browser).</div>
+    <input id="keyInput" type="password" placeholder="Paste STATS_KEY...">
+    <button id="saveKeyBtn" class="primary" style="width:100%;">Unlock Dashboard</button>
+    <div id="authErr" class="err"></div>
+  </div>
+
+  <div id="app" class="wrap" style="display:none;">
+    <header>
+      <div>
+        <h1>Empire Traffic Command Center</h1>
+        <div class="sub" id="statusLine">Loading network telemetry...</div>
+      </div>
+      <div class="actions">
+        <button id="refreshBtn" class="primary">Refresh Now</button>
+        <button id="csvBtn">Export CSV</button>
+        <button id="resetKeyBtn">Change Key</button>
+      </div>
+    </header>
+
+    <section class="kpis" id="kpiGrid"></section>
+
+    <div class="controls">
+      <div class="tabs" id="filterTabs">
+        <button class="tab active" data-filter="all">All 250</button>
+        <button class="tab" data-filter="traffic">Getting Traffic</button>
+        <button class="tab" data-filter="humans">Human Views &gt; 0</button>
+        <button class="tab" data-filter="ai">AI Referrals</button>
+        <button class="tab" data-filter="zero">Zero Traffic</button>
+        <button class="tab" data-filter="github_pages">GitHub Pages</button>
+        <button class="tab" data-filter="netlify">Netlify</button>
+        <button class="tab" data-filter="vercel">Vercel</button>
+      </div>
+      <div class="search-row">
+        <input id="searchBox" type="search" placeholder="Search hub name, slug, or category...">
+        <select id="sortSelect">
+          <option value="humans">Sort: Human Views</option>
+          <option value="today">Sort: Today's Hits</option>
+          <option value="clicks">Sort: Outbound Clicks</option>
+          <option value="ai">Sort: AI Referrals</option>
+          <option value="bots">Sort: Bot Crawls</option>
+          <option value="total">Sort: Total Views</option>
+          <option value="recent">Sort: Most Recent</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Hub</th>
+            <th>Host</th>
+            <th class="num">Human Views</th>
+            <th class="num">Today</th>
+            <th class="num">Clicks</th>
+            <th class="num">AI Refs</th>
+            <th class="num">Bots</th>
+            <th>Top Referrer</th>
+            <th>Last Seen</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const qs = new URLSearchParams(location.search);
+      let statsKey = qs.get("key") || localStorage.getItem("empire_stats_key") || "";
+      if (qs.get("key")) localStorage.setItem("empire_stats_key", statsKey);
+
+      let catalog = [];
+      let statsData = null;
+      let mergedRows = [];
+      let activeFilter = "all";
+      let expandedSlug = null;
+
+      const authScreen = document.getElementById("authScreen");
+      const app = document.getElementById("app");
+      const authErr = document.getElementById("authErr");
+      const keyInput = document.getElementById("keyInput");
+
+      function esc(str) {
+        return String(str || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      }
+
+      function topKey(mapObj) {
+        const entries = Object.entries(mapObj || {});
+        if (!entries.length) return "-";
+        entries.sort((a, b) => b[1] - a[1]);
+        return `${entries[0][0]} (${entries[0][1]})`;
+      }
+
+      function fmtAgo(iso) {
+        if (!iso) return "Never";
+        const diff = Math.max(0, Math.floor((Date.now() - new Date(iso).getTime()) / 1000));
+        if (diff < 60) return `${diff}s ago`;
+        if (diff < 3600) return `${Math.floor(diff / 60)}m ago`;
+        if (diff < 86400) return `${Math.floor(diff / 3600)}h ago`;
+        return `${Math.floor(diff / 86400)}d ago`;
+      }
+
+      function platBadge(p) {
+        if (p === "github_pages") return '<span class="badge b-gh">GitHub Pages</span>';
+        if (p === "netlify") return '<span class="badge b-net">Netlify</span>';
+        if (p === "vercel") return '<span class="badge b-vc">Vercel</span>';
+        return `<span class="badge">${esc(p || "other")}</span>`;
+      }
+
+      async function loadAll() {
+        if (!statsKey) {
+          authScreen.style.display = "block";
+          app.style.display = "none";
+          return;
+        }
+        try {
+          const [catRes, statRes] = await Promise.all([
+            fetch("/catalog.json", { cache: "no-store" }),
+            fetch(`/api/stats?key=${encodeURIComponent(statsKey)}`, { cache: "no-store" })
+          ]);
+          if (statRes.status === 401) {
+            authErr.textContent = "Invalid STATS_KEY. Please check and try again.";
+            authScreen.style.display = "block";
+            app.style.display = "none";
+            return;
+          }
+          if (!statRes.ok) throw new Error(`HTTP ${statRes.status}`);
+          catalog = catRes.ok ? await catRes.json() : [];
+          statsData = await statRes.json();
+
+          authScreen.style.display = "none";
+          app.style.display = "block";
+          mergeAndRender();
+        } catch (err) {
+          document.getElementById("statusLine").textContent = "Error loading telemetry: " + err.message;
+        }
+      }
+
+      function mergeAndRender() {
+        const bySlug = new Map();
+        for (const s of (statsData.sites || [])) bySlug.set(s.slug, s);
+        const todayKey = statsData.today;
+
+        mergedRows = catalog.map((c) => {
+          const st = bySlug.get(c.slug) || {};
+          bySlug.delete(c.slug);
+          const bots = (st.search_bot_views || 0) + (st.ai_bot_views || 0) + (st.other_bot_views || 0);
+          const td = st.days?.[todayKey] || {};
+          return {
+            ...c,
+            total_views: st.total_views || 0,
+            human_views: st.human_views || 0,
+            search_bot_views: st.search_bot_views || 0,
+            ai_bot_views: st.ai_bot_views || 0,
+            other_bot_views: st.other_bot_views || 0,
+            bots,
+            clicks: st.clicks || 0,
+            ai_referrals: st.ai_referrals || 0,
+            today_views: td.views || 0,
+            today_humans: td.humans || 0,
+            last_seen: st.last_seen || "",
+            referrers: st.referrers || {},
+            ai_engines: st.ai_engines || {},
+            countries: st.countries || {},
+            days: st.days || {},
+            top_clicks: st.top_clicks || {},
+            recent: st.recent || []
+          };
+        });
+
+        for (const [slug, st] of bySlug.entries()) {
+          const bots = (st.search_bot_views || 0) + (st.ai_bot_views || 0) + (st.other_bot_views || 0);
+          const td = st.days?.[todayKey] || {};
+          mergedRows.push({
+            slug,
+            name: slug,
+            category: "Unlisted",
+            live_url: st.host ? `https://${st.host}/` : "",
+            hosting_platform: "other",
+            total_views: st.total_views || 0,
+            human_views: st.human_views || 0,
+            search_bot_views: st.search_bot_views || 0,
+            ai_bot_views: st.ai_bot_views || 0,
+            other_bot_views: st.other_bot_views || 0,
+            bots,
+            clicks: st.clicks || 0,
+            ai_referrals: st.ai_referrals || 0,
+            today_views: td.views || 0,
+            today_humans: td.humans || 0,
+            last_seen: st.last_seen || "",
+            referrers: st.referrers || {},
+            ai_engines: st.ai_engines || {},
+            countries: st.countries || {},
+            days: st.days || {},
+            top_clicks: st.top_clicks || {},
+            recent: st.recent || []
+          });
+        }
+
+        renderKpis();
+        renderTable();
+      }
+
+      function renderKpis() {
+        const t = statsData.totals || {};
+        const totalHubs = catalog.length || mergedRows.length;
+        const activeHubs = mergedRows.filter((r) => r.total_views > 0 || r.clicks > 0).length;
+        const totalBots = (t.search_bot_views || 0) + (t.ai_bot_views || 0) + (t.other_bot_views || 0);
+
+        document.getElementById("statusLine").textContent =
+          `Independent First-Party Tracker • Last updated ${new Date(statsData.generated_at).toLocaleString()} • Zero Google Analytics`;
+
+        const cards = [
+          { label: "Active Hubs", val: `${activeHubs} / ${totalHubs}`, hint: `${totalHubs - activeHubs} hubs with zero hits yet` },
+          { label: "Human Views", val: (t.human_views || 0).toLocaleString(), hint: `${(t.total_views || 0).toLocaleString()} total views (incl. bots)` },
+          { label: "Today's Hits", val: (t.today_humans || 0).toLocaleString(), hint: `${(t.today_views || 0).toLocaleString()} total today (${statsData.today})` },
+          { label: "Outbound Clicks", val: (t.clicks || 0).toLocaleString(), hint: `${(t.today_clicks || 0).toLocaleString()} clicks today` },
+          { label: "AI Referrals", val: (t.ai_referrals || 0).toLocaleString(), hint: "ChatGPT / Gemini / Perplexity / Claude" },
+          { label: "Bot Crawls", val: totalBots.toLocaleString(), hint: `Search: ${t.search_bot_views || 0} • AI: ${t.ai_bot_views || 0}` }
+        ];
+
+        document.getElementById("kpiGrid").innerHTML = cards.map((c) => `
+          <div class="kpi">
+            <div class="label">${c.label}</div>
+            <div class="val">${c.val}</div>
+            <div class="hint">${c.hint}</div>
+          </div>
+        `).join("");
+      }
+
+      function getFilteredSorted() {
+        const q = document.getElementById("searchBox").value.trim().toLowerCase();
+        const sortBy = document.getElementById("sortSelect").value;
+
+        let list = mergedRows.filter((r) => {
+          if (activeFilter === "traffic" && r.total_views === 0 && r.clicks === 0) return false;
+          if (activeFilter === "humans" && r.human_views === 0) return false;
+          if (activeFilter === "ai" && r.ai_referrals === 0) return false;
+          if (activeFilter === "zero" && (r.total_views > 0 || r.clicks > 0)) return false;
+          if (["github_pages", "netlify", "vercel"].includes(activeFilter) && r.hosting_platform !== activeFilter) return false;
+          if (q) {
+            const hay = `${r.name} ${r.slug} ${r.category} ${r.live_url}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        list.sort((a, b) => {
+          if (sortBy === "today") return (b.today_views - a.today_views) || (b.human_views - a.human_views);
+          if (sortBy === "clicks") return (b.clicks - a.clicks) || (b.human_views - a.human_views);
+          if (sortBy === "ai") return (b.ai_referrals - a.ai_referrals) || (b.human_views - a.human_views);
+          if (sortBy === "bots") return (b.bots - a.bots) || (b.total_views - a.total_views);
+          if (sortBy === "total") return (b.total_views - a.total_views) || (b.clicks - a.clicks);
+          if (sortBy === "recent") return (b.last_seen || "").localeCompare(a.last_seen || "");
+          return (b.human_views - a.human_views) || (b.total_views - a.total_views) || a.slug.localeCompare(b.slug);
+        });
+        return list;
+      }
+
+      function kvList(obj, emptyLabel = "No data yet") {
+        const entries = Object.entries(obj || {}).sort((a, b) => b[1] - a[1]).slice(0, 8);
+        if (!entries.length) return `<div class="muted" style="font-size:0.8rem;">${emptyLabel}</div>`;
+        return entries.map(([k, v]) => `<div class="kv"><span title="${esc(k)}">${esc(k)}</span><strong>${v}</strong></div>`).join("");
+      }
+
+      function renderDrawer(r) {
+        const daysHtml = Object.entries(r.days || {})
+          .sort((a, b) => b[0].localeCompare(a[0]))
+          .slice(0, 7)
+          .map(([d, m]) => `<div class="kv"><span>${d}</span><strong>${m.humans || 0}h / ${m.bots || 0}b / ${m.clicks || 0}c</strong></div>`)
+          .join("") || '<div class="muted" style="font-size:0.8rem;">No daily history yet</div>';
+
+        const recentHtml = (r.recent || []).slice(0, 6).map((ev) =>
+          `<div class="kv"><span>${ev.ev} • ${esc(ev.ref)}${ev.ai ? ` (${esc(ev.ai)})` : ""}${ev.bot ? ` [${esc(ev.bot)}]` : ""}</span><span>${esc(ev.country)} • ${fmtAgo(ev.t)}</span></div>`
+        ).join("") || '<div class="muted" style="font-size:0.8rem;">No events yet</div>';
+
+        return `
+          <div class="drawer">
+            <div class="panel"><h4>Top Referrers</h4>${kvList(r.referrers)}</div>
+            <div class="panel"><h4>Countries & AI Engines</h4>${kvList(r.countries)}<div style="margin-top:8px;">${kvList(r.ai_engines, "No AI referrals yet")}</div></div>
+            <div class="panel"><h4>Top Outbound Clicks</h4>${kvList(r.top_clicks, "No outbound clicks yet")}</div>
+            <div class="panel"><h4>Last 7 Days (humans / bots / clicks)</h4>${daysHtml}</div>
+            <div class="panel" style="grid-column: 1 / -1;"><h4>Latest Events</h4>${recentHtml}</div>
+          </div>
+        `;
+      }
+
+      function renderTable() {
+        const rows = getFilteredSorted();
+        const tbody = document.getElementById("tableBody");
+        if (!rows.length) {
+          tbody.innerHTML = '<tr><td colspan="10" class="muted" style="text-align:center;padding:28px;">No matching hubs.</td></tr>';
+          return;
+        }
+        tbody.innerHTML = rows.map((r, i) => {
+          const status = (r.total_views > 0 || r.clicks > 0)
+            ? `<span class="badge b-live">LIVE</span>`
+            : `<span class="badge b-zero">0 hits</span>`;
+          const aiTag = r.ai_referrals > 0 ? ` <span class="badge b-ai">AI:${r.ai_referrals}</span>` : "";
+          const mainRow = `
+            <tr class="site-row" data-slug="${esc(r.slug)}">
+              <td class="muted">${i + 1}</td>
+              <td>
+                <a class="site-link" href="${esc(r.live_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(r.name)}</a>
+                ${status}${aiTag}
+                <div class="muted" style="font-size:0.75rem;">${esc(r.slug)} • ${esc(r.category)}</div>
+              </td>
+              <td>${platBadge(r.hosting_platform)}</td>
+              <td class="num"><strong>${r.human_views.toLocaleString()}</strong></td>
+              <td class="num">${r.today_views.toLocaleString()}</td>
+              <td class="num">${r.clicks.toLocaleString()}</td>
+              <td class="num">${r.ai_referrals.toLocaleString()}</td>
+              <td class="num">${r.bots.toLocaleString()}</td>
+              <td>${esc(topKey(r.referrers))}</td>
+              <td class="muted">${fmtAgo(r.last_seen)}</td>
+            </tr>
+          `;
+          const detailRow = expandedSlug === r.slug
+            ? `<tr><td colspan="10" style="padding:0;">${renderDrawer(r)}</td></tr>`
+            : "";
+          return mainRow + detailRow;
+        }).join("");
+
+        tbody.querySelectorAll("tr.site-row").forEach((tr) => {
+          tr.addEventListener("click", () => {
+            const slug = tr.getAttribute("data-slug");
+            expandedSlug = expandedSlug === slug ? null : slug;
+            renderTable();
+          });
+        });
+      }
+
+      document.querySelectorAll("#filterTabs .tab").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#filterTabs .tab").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeFilter = btn.getAttribute("data-filter");
+          renderTable();
+        });
+      });
+
+      document.getElementById("searchBox").addEventListener("input", renderTable);
+      document.getElementById("sortSelect").addEventListener("change", renderTable);
+      document.getElementById("refreshBtn").addEventListener("click", loadAll);
+
+      document.getElementById("resetKeyBtn").addEventListener("click", () => {
+        localStorage.removeItem("empire_stats_key");
+        statsKey = "";
+        keyInput.value = "";
+        authErr.textContent = "";
+        authScreen.style.display = "block";
+        app.style.display = "none";
+      });
+
+      document.getElementById("saveKeyBtn").addEventListener("click", () => {
+        const val = keyInput.value.trim();
+        if (!val) return;
+        statsKey = val;
+        localStorage.setItem("empire_stats_key", val);
+        authErr.textContent = "";
+        loadAll();
+      });
+
+      document.getElementById("csvBtn").addEventListener("click", () => {
+        const rows = getFilteredSorted();
+        const header = ["slug", "name", "platform", "live_url", "human_views", "today_views", "clicks", "ai_referrals", "bots", "total_views", "last_seen"];
+        const lines = [header.join(",")];
+        for (const r of rows) {
+          lines.push(header.map((k) => `"${String(r[k] ?? "").replace(/"/g, '""')}"`).join(","));
+        }
+        const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `empire-traffic-${new Date().toISOString().slice(0, 10)}.csv`;
+        a.click();
+      });
+
+      loadAll();
+    })();
+  </script>
+</body>
+</html>

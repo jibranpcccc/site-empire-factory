@@ -192,9 +192,12 @@ def select_fresh_communities(niche, existing_groups, count=1):
     niche_topics = niche.get("niche", "")
     cat = find_matching_category(niche_name, niche_topics)
     
-    # 1. Collect candidates from main database
+    # 1. Collect candidates from main database (strict=True prevents general_tech cross-niche bleeding)
     candidates = []
-    pool = get_verified_communities_for_niche(niche_name, niche_topics, 80)
+    try:
+        pool = get_verified_communities_for_niche(niche_name, niche_topics, 80, strict=True)
+    except TypeError:
+        pool = get_verified_communities_for_niche(niche_name, niche_topics, 80)
     for c in pool:
         u = str(c.get("joinUrl", "")).strip().lower()
         t = str(c.get("title", "")).strip().lower()
@@ -252,9 +255,16 @@ def select_fresh_communities(niche, existing_groups, count=1):
             }
             fresh_items.append(fresh_item)
     else:
-        # Fallback refresh: re-verify and bump the top existing item with today's verification stamp
+        # Fallback refresh: rotate oldest-updated on-niche existing item with today's verification stamp
         if existing_groups:
-            refreshed = dict(existing_groups[0])
+            bleed_titles = {"hacker news community", "linux users community discord", "dev community webdev hub", "techcrunch official channel"}
+            pool_existing = existing_groups
+            if cat not in ("general_tech", "coding", "ai", "cloud_devops", "cybersecurity"):
+                filtered = [g for g in existing_groups if str(g.get("title", "")).strip().lower() not in bleed_titles]
+                if filtered:
+                    pool_existing = filtered
+            oldest = sorted(pool_existing, key=lambda g: str(g.get("lastUpdated", "")))[0]
+            refreshed = dict(oldest)
             refreshed["isTodaysPick"] = True
             refreshed["lastUpdated"] = today_str
             refreshed["featured"] = True

@@ -99,6 +99,7 @@ Autonomous Site Empire Factory
 - Strictly capped at 3 sites per run to protect account velocity and quality.
 """
 import os, sys, time, json, datetime, urllib.request, urllib.parse, subprocess, shutil, xmlrpc.client
+from tracker_snippet import get_tracker_snippet
 from eeat_pages import shared_page_styles, build_top_nav, build_footer, build_about_page, build_submit_page, build_contact_page, build_privacy_page, build_terms_page
 from community_database import (
     VERIFIED_COMMUNITIES_DATABASE,
@@ -788,6 +789,7 @@ def build_html(niche, communities, live_url):
         
         footer {{ text-align: center; color: var(--muted); font-size: 0.85rem; padding: 40px 20px 0; border-top: 1px solid var(--border); margin-top: 50px; }}
     </style>
+{get_tracker_snippet(slug, live_url)}
 </head>
 <body>
     {build_top_nav(niche, live_url, "directory")}

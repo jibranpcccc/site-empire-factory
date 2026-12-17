@@ -1,4 +1,5 @@
 import json, datetime
+from tracker_snippet import get_tracker_snippet
 
 GA4_HEAD_TAG = """    <!-- Google Analytics 4 (GA4) Unified Measurement Tag & AI Referral Attribution -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-CK7NVYS1Y9"></script>
@@ -245,6 +246,7 @@ def build_about_page(niche, live_url):
     <style>
 {shared_page_styles(accent)}
     </style>
+{get_tracker_snippet(niche.get("slug", ""), live_url)}
 </head>
 <body>
 {build_top_nav(niche, live_url, "about")}
@@ -345,6 +347,7 @@ def build_submit_page(niche, live_url):
     <style>
 {shared_page_styles(accent)}
     </style>
+{get_tracker_snippet(niche.get("slug", ""), live_url)}
 </head>
 <body>
 {build_top_nav(niche, live_url, "submit")}
@@ -491,6 +494,7 @@ def build_contact_page(niche, live_url):
     <style>
 {shared_page_styles(accent)}
     </style>
+{get_tracker_snippet(niche.get("slug", ""), live_url)}
 </head>
 <body>
 {build_top_nav(niche, live_url, "contact")}
@@ -631,6 +635,7 @@ def build_privacy_page(niche, live_url):
     <style>
 {shared_page_styles(accent)}
     </style>
+{get_tracker_snippet(niche.get("slug", ""), live_url)}
 </head>
 <body>
 {build_top_nav(niche, live_url)}
@@ -740,6 +745,7 @@ def build_terms_page(niche, live_url):
     <style>
 {shared_page_styles(accent)}
     </style>
+{get_tracker_snippet(niche.get("slug", ""), live_url)}
 </head>
 <body>
 {build_top_nav(niche, live_url)}
