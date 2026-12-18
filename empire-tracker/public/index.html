@@ -27,7 +27,7 @@
       color: var(--text);
       line-height: 1.45;
     }
-    .wrap { max-width: 1380px; margin: 0 auto; padding: 20px; }
+    .wrap { max-width: 1440px; margin: 0 auto; padding: 20px; }
     header {
       display: flex;
       flex-wrap: wrap;
@@ -51,11 +51,12 @@
     button { cursor: pointer; font-weight: 600; transition: 0.15s border-color, 0.15s background; }
     button:hover { border-color: var(--accent); background: var(--surface-2); }
     button.primary { background: rgba(56, 189, 248, 0.14); border-color: var(--accent); color: var(--accent); }
+    button.on { background: rgba(16, 185, 129, 0.14); border-color: var(--green); color: var(--green); }
     .kpis {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 12px;
-      margin: 18px 0;
+      margin: 18px 0 14px;
     }
     .kpi {
       background: var(--surface);
@@ -63,9 +64,40 @@
       border-radius: 10px;
       padding: 14px 16px;
     }
-    .kpi .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
-    .kpi .val { font-size: 1.65rem; font-weight: 800; margin-top: 4px; }
-    .kpi .hint { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+    .kpi .label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi .val { font-size: 1.6rem; font-weight: 800; margin-top: 4px; }
+    .kpi .hint { font-size: 0.77rem; color: var(--muted); margin-top: 2px; }
+    .net-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .net-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .net-card h3 {
+      margin: 0 0 8px 0;
+      font-size: 0.76rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .pill.org { border-color: rgba(16, 185, 129, 0.45); color: var(--green); }
     .controls {
       display: flex;
       flex-wrap: wrap;
@@ -78,7 +110,7 @@
     .tab { padding: 6px 11px; font-size: 0.8rem; border-radius: 999px; }
     .tab.active { background: var(--accent); color: #04101a; border-color: var(--accent); }
     .search-row { display: flex; flex-wrap: wrap; gap: 8px; }
-    input[type="search"] { min-width: 240px; }
+    input[type="search"] { min-width: 230px; }
     .table-wrap {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -105,6 +137,7 @@
     .b-live { color: var(--green); border-color: rgba(16,185,129,0.35); background: rgba(16,185,129,0.08); }
     .b-zero { color: var(--muted); }
     .b-ai { color: var(--purple); border-color: rgba(168,85,247,0.35); background: rgba(168,85,247,0.08); }
+    .b-org { color: var(--amber); border-color: rgba(245,158,11,0.35); background: rgba(245,158,11,0.08); }
     .site-link { color: var(--accent); text-decoration: none; font-weight: 600; }
     .site-link:hover { text-decoration: underline; }
     .drawer {
@@ -149,6 +182,13 @@
         <div class="sub" id="statusLine">Loading network telemetry...</div>
       </div>
       <div class="actions">
+        <select id="rangeSelect" title="Date Range">
+          <option value="all">Range: All Time</option>
+          <option value="today">Range: Today</option>
+          <option value="7d">Range: Last 7 Days</option>
+          <option value="30d">Range: Last 30 Days</option>
+        </select>
+        <button id="autoRefreshBtn">Auto-Refresh: OFF</button>
         <button id="refreshBtn" class="primary">Refresh Now</button>
         <button id="csvBtn">Export CSV</button>
         <button id="resetKeyBtn">Change Key</button>
@@ -157,10 +197,22 @@
 
     <section class="kpis" id="kpiGrid"></section>
 
+    <section class="net-strip">
+      <div class="net-card">
+        <h3>Network Top Referrers (All 250 Hubs)</h3>
+        <div class="pills" id="netRefs"></div>
+      </div>
+      <div class="net-card">
+        <h3>Network Top Countries (All 250 Hubs)</h3>
+        <div class="pills" id="netCountries"></div>
+      </div>
+    </section>
+
     <div class="controls">
       <div class="tabs" id="filterTabs">
         <button class="tab active" data-filter="all">All 250</button>
         <button class="tab" data-filter="traffic">Getting Traffic</button>
+        <button class="tab" data-filter="referred">Referred / Organic</button>
         <button class="tab" data-filter="humans">Human Views &gt; 0</button>
         <button class="tab" data-filter="ai">AI Referrals</button>
         <button class="tab" data-filter="zero">Zero Traffic</button>
@@ -171,6 +223,7 @@
       <div class="search-row">
         <input id="searchBox" type="search" placeholder="Search hub name, slug, or category...">
         <select id="sortSelect">
+          <option value="uniques">Sort: Unique Visitors</option>
           <option value="humans">Sort: Human Views</option>
           <option value="today">Sort: Today's Hits</option>
           <option value="clicks">Sort: Outbound Clicks</option>
@@ -189,6 +242,7 @@
             <th>#</th>
             <th>Hub</th>
             <th>Host</th>
+            <th class="num">Uniques</th>
             <th class="num">Human Views</th>
             <th class="num">Today</th>
             <th class="num">Clicks</th>
@@ -213,7 +267,9 @@
       let statsData = null;
       let mergedRows = [];
       let activeFilter = "all";
+      let activeRange = "all";
       let expandedSlug = null;
+      let autoTimer = null;
 
       const authScreen = document.getElementById("authScreen");
       const app = document.getElementById("app");
@@ -228,7 +284,13 @@
         const entries = Object.entries(mapObj || {});
         if (!entries.length) return "-";
         entries.sort((a, b) => b[1] - a[1]);
+        const nonDirect = entries.find(([k]) => k !== "direct");
+        if (nonDirect) return `${nonDirect[0]} (${nonDirect[1]})`;
         return `${entries[0][0]} (${entries[0][1]})`;
+      }
+
+      function hasNonDirectRef(mapObj) {
+        return Object.keys(mapObj || {}).some((k) => k && k !== "direct");
       }
 
       function fmtAgo(iso) {
@@ -245,6 +307,43 @@
         if (p === "netlify") return '<span class="badge b-net">Netlify</span>';
         if (p === "vercel") return '<span class="badge b-vc">Vercel</span>';
         return `<span class="badge">${esc(p || "other")}</span>`;
+      }
+
+      function getWindowDays(daysCount, todayStr) {
+        const base = new Date((todayStr || new Date().toISOString().slice(0, 10)) + "T00:00:00Z");
+        const allowed = new Set();
+        for (let i = 0; i < daysCount; i++) {
+          const d = new Date(base.getTime() - i * 86400000);
+          allowed.add(d.toISOString().slice(0, 10));
+        }
+        return allowed;
+      }
+
+      function computeRangeMetrics(st, todayKey) {
+        if (!st) return { total_views: 0, human_views: 0, unique_visitors: 0, bots: 0, clicks: 0, ai_referrals: 0 };
+        if (activeRange === "all") {
+          return {
+            total_views: st.total_views || 0,
+            human_views: st.human_views || 0,
+            unique_visitors: st.unique_visitors || 0,
+            bots: (st.search_bot_views || 0) + (st.ai_bot_views || 0) + (st.other_bot_views || 0),
+            clicks: st.clicks || 0,
+            ai_referrals: st.ai_referrals || 0
+          };
+        }
+        const winDays = activeRange === "today" ? 1 : activeRange === "7d" ? 7 : 30;
+        const allowed = getWindowDays(winDays, todayKey);
+        let views = 0, humans = 0, uniques = 0, bots = 0, clicks = 0, ai_refs = 0;
+        for (const [dKey, m] of Object.entries(st.days || {})) {
+          if (!allowed.has(dKey) || !m) continue;
+          views += m.views || 0;
+          humans += m.humans || 0;
+          uniques += m.uniques || 0;
+          bots += m.bots || 0;
+          clicks += m.clicks || 0;
+          ai_refs += m.ai_refs || 0;
+        }
+        return { total_views: views, human_views: humans, unique_visitors: uniques, bots, clicks, ai_referrals: ai_refs };
       }
 
       async function loadAll() {
@@ -282,34 +381,30 @@
         const todayKey = statsData.today;
 
         mergedRows = catalog.map((c) => {
-          const st = bySlug.get(c.slug) || {};
-          bySlug.delete(c.slug);
-          const bots = (st.search_bot_views || 0) + (st.ai_bot_views || 0) + (st.other_bot_views || 0);
-          const td = st.days?.[todayKey] || {};
+          const st = bySlug.get(c.slug) || null;
+          if (st) bySlug.delete(c.slug);
+          const m = computeRangeMetrics(st, todayKey);
+          const td = st?.days?.[todayKey] || {};
           return {
             ...c,
-            total_views: st.total_views || 0,
-            human_views: st.human_views || 0,
-            search_bot_views: st.search_bot_views || 0,
-            ai_bot_views: st.ai_bot_views || 0,
-            other_bot_views: st.other_bot_views || 0,
-            bots,
-            clicks: st.clicks || 0,
-            ai_referrals: st.ai_referrals || 0,
+            ...m,
+            search_bot_views: st?.search_bot_views || 0,
+            ai_bot_views: st?.ai_bot_views || 0,
+            other_bot_views: st?.other_bot_views || 0,
             today_views: td.views || 0,
             today_humans: td.humans || 0,
-            last_seen: st.last_seen || "",
-            referrers: st.referrers || {},
-            ai_engines: st.ai_engines || {},
-            countries: st.countries || {},
-            days: st.days || {},
-            top_clicks: st.top_clicks || {},
-            recent: st.recent || []
+            last_seen: st?.last_seen || "",
+            referrers: st?.referrers || {},
+            ai_engines: st?.ai_engines || {},
+            countries: st?.countries || {},
+            days: st?.days || {},
+            top_clicks: st?.top_clicks || {},
+            recent: st?.recent || []
           };
         });
 
         for (const [slug, st] of bySlug.entries()) {
-          const bots = (st.search_bot_views || 0) + (st.ai_bot_views || 0) + (st.other_bot_views || 0);
+          const m = computeRangeMetrics(st, todayKey);
           const td = st.days?.[todayKey] || {};
           mergedRows.push({
             slug,
@@ -317,14 +412,10 @@
             category: "Unlisted",
             live_url: st.host ? `https://${st.host}/` : "",
             hosting_platform: "other",
-            total_views: st.total_views || 0,
-            human_views: st.human_views || 0,
+            ...m,
             search_bot_views: st.search_bot_views || 0,
             ai_bot_views: st.ai_bot_views || 0,
             other_bot_views: st.other_bot_views || 0,
-            bots,
-            clicks: st.clicks || 0,
-            ai_referrals: st.ai_referrals || 0,
             today_views: td.views || 0,
             today_humans: td.humans || 0,
             last_seen: st.last_seen || "",
@@ -338,6 +429,7 @@
         }
 
         renderKpis();
+        renderNetworkStrip();
         renderTable();
       }
 
@@ -345,18 +437,25 @@
         const t = statsData.totals || {};
         const totalHubs = catalog.length || mergedRows.length;
         const activeHubs = mergedRows.filter((r) => r.total_views > 0 || r.clicks > 0).length;
-        const totalBots = (t.search_bot_views || 0) + (t.ai_bot_views || 0) + (t.other_bot_views || 0);
+
+        const sumUniques = mergedRows.reduce((s, r) => s + r.unique_visitors, 0);
+        const sumHumans = mergedRows.reduce((s, r) => s + r.human_views, 0);
+        const sumViews = mergedRows.reduce((s, r) => s + r.total_views, 0);
+        const sumClicks = mergedRows.reduce((s, r) => s + r.clicks, 0);
+        const sumAi = mergedRows.reduce((s, r) => s + r.ai_referrals, 0);
+        const sumBots = mergedRows.reduce((s, r) => s + r.bots, 0);
+        const rangeLabel = activeRange === "all" ? "All Time" : activeRange === "today" ? "Today" : activeRange === "7d" ? "Last 7 Days" : "Last 30 Days";
 
         document.getElementById("statusLine").textContent =
-          `Independent First-Party Tracker • Last updated ${new Date(statsData.generated_at).toLocaleString()} • Zero Google Analytics`;
+          `Independent First-Party Tracker • ${rangeLabel} • Last updated ${new Date(statsData.generated_at).toLocaleString()} • Zero Google Analytics`;
 
         const cards = [
-          { label: "Active Hubs", val: `${activeHubs} / ${totalHubs}`, hint: `${totalHubs - activeHubs} hubs with zero hits yet` },
-          { label: "Human Views", val: (t.human_views || 0).toLocaleString(), hint: `${(t.total_views || 0).toLocaleString()} total views (incl. bots)` },
-          { label: "Today's Hits", val: (t.today_humans || 0).toLocaleString(), hint: `${(t.today_views || 0).toLocaleString()} total today (${statsData.today})` },
-          { label: "Outbound Clicks", val: (t.clicks || 0).toLocaleString(), hint: `${(t.today_clicks || 0).toLocaleString()} clicks today` },
-          { label: "AI Referrals", val: (t.ai_referrals || 0).toLocaleString(), hint: "ChatGPT / Gemini / Perplexity / Claude" },
-          { label: "Bot Crawls", val: totalBots.toLocaleString(), hint: `Search: ${t.search_bot_views || 0} • AI: ${t.ai_bot_views || 0}` }
+          { label: "Active Hubs", val: `${activeHubs} / ${totalHubs}`, hint: `${totalHubs - activeHubs} hubs with 0 hits in range` },
+          { label: "Unique Visitors", val: sumUniques.toLocaleString(), hint: `Today: ${(t.today_uniques || 0).toLocaleString()} cookieless uniques` },
+          { label: "Human Views", val: sumHumans.toLocaleString(), hint: `${sumViews.toLocaleString()} total views (incl. bots)` },
+          { label: "Outbound Clicks", val: sumClicks.toLocaleString(), hint: `Today: ${(t.today_clicks || 0).toLocaleString()} join & copy clicks` },
+          { label: "AI Referrals", val: sumAi.toLocaleString(), hint: "ChatGPT / Gemini / Perplexity / Claude" },
+          { label: "Bot Crawls", val: sumBots.toLocaleString(), hint: `All-time Search: ${t.search_bot_views || 0} • AI: ${t.ai_bot_views || 0}` }
         ];
 
         document.getElementById("kpiGrid").innerHTML = cards.map((c) => `
@@ -368,12 +467,26 @@
         `).join("");
       }
 
+      function renderNetworkStrip() {
+        const refs = Object.entries(statsData.network_referrers || {}).slice(0, 12);
+        const countries = Object.entries(statsData.network_countries || {}).slice(0, 12);
+
+        document.getElementById("netRefs").innerHTML = refs.length
+          ? refs.map(([k, v]) => `<span class="pill ${k !== "direct" ? "org" : ""}">${esc(k)}: <strong>${v}</strong></span>`).join("")
+          : '<span class="muted" style="font-size:0.8rem;">No referrers yet</span>';
+
+        document.getElementById("netCountries").innerHTML = countries.length
+          ? countries.map(([k, v]) => `<span class="pill">${esc(k)}: <strong>${v}</strong></span>`).join("")
+          : '<span class="muted" style="font-size:0.8rem;">No countries yet</span>';
+      }
+
       function getFilteredSorted() {
         const q = document.getElementById("searchBox").value.trim().toLowerCase();
         const sortBy = document.getElementById("sortSelect").value;
 
         let list = mergedRows.filter((r) => {
           if (activeFilter === "traffic" && r.total_views === 0 && r.clicks === 0) return false;
+          if (activeFilter === "referred" && !hasNonDirectRef(r.referrers)) return false;
           if (activeFilter === "humans" && r.human_views === 0) return false;
           if (activeFilter === "ai" && r.ai_referrals === 0) return false;
           if (activeFilter === "zero" && (r.total_views > 0 || r.clicks > 0)) return false;
@@ -386,6 +499,7 @@
         });
 
         list.sort((a, b) => {
+          if (sortBy === "uniques") return (b.unique_visitors - a.unique_visitors) || (b.human_views - a.human_views) || a.slug.localeCompare(b.slug);
           if (sortBy === "today") return (b.today_views - a.today_views) || (b.human_views - a.human_views);
           if (sortBy === "clicks") return (b.clicks - a.clicks) || (b.human_views - a.human_views);
           if (sortBy === "ai") return (b.ai_referrals - a.ai_referrals) || (b.human_views - a.human_views);
@@ -407,19 +521,19 @@
         const daysHtml = Object.entries(r.days || {})
           .sort((a, b) => b[0].localeCompare(a[0]))
           .slice(0, 7)
-          .map(([d, m]) => `<div class="kv"><span>${d}</span><strong>${m.humans || 0}h / ${m.bots || 0}b / ${m.clicks || 0}c</strong></div>`)
+          .map(([d, m]) => `<div class="kv"><span>${d}</span><strong>${m.uniques || 0}u / ${m.humans || 0}h / ${m.bots || 0}b / ${m.clicks || 0}c</strong></div>`)
           .join("") || '<div class="muted" style="font-size:0.8rem;">No daily history yet</div>';
 
         const recentHtml = (r.recent || []).slice(0, 6).map((ev) =>
-          `<div class="kv"><span>${ev.ev} • ${esc(ev.ref)}${ev.ai ? ` (${esc(ev.ai)})` : ""}${ev.bot ? ` [${esc(ev.bot)}]` : ""}</span><span>${esc(ev.country)} • ${fmtAgo(ev.t)}</span></div>`
+          `<div class="kv"><span>${ev.ev} • ${esc(ev.ref)}${ev.ai ? ` (${esc(ev.ai)})` : ""}${ev.bot ? ` [${esc(ev.bot)}]` : ""}${ev.target ? ` → ${esc(ev.target)}` : ""}</span><span>${esc(ev.country)} • ${fmtAgo(ev.t)}</span></div>`
         ).join("") || '<div class="muted" style="font-size:0.8rem;">No events yet</div>';
 
         return `
           <div class="drawer">
             <div class="panel"><h4>Top Referrers</h4>${kvList(r.referrers)}</div>
             <div class="panel"><h4>Countries & AI Engines</h4>${kvList(r.countries)}<div style="margin-top:8px;">${kvList(r.ai_engines, "No AI referrals yet")}</div></div>
-            <div class="panel"><h4>Top Outbound Clicks</h4>${kvList(r.top_clicks, "No outbound clicks yet")}</div>
-            <div class="panel"><h4>Last 7 Days (humans / bots / clicks)</h4>${daysHtml}</div>
+            <div class="panel"><h4>Top Outbound & Copy Clicks</h4>${kvList(r.top_clicks, "No outbound clicks yet")}</div>
+            <div class="panel"><h4>Last 7 Days (uniques / humans / bots / clicks)</h4>${daysHtml}</div>
             <div class="panel" style="grid-column: 1 / -1;"><h4>Latest Events</h4>${recentHtml}</div>
           </div>
         `;
@@ -429,7 +543,7 @@
         const rows = getFilteredSorted();
         const tbody = document.getElementById("tableBody");
         if (!rows.length) {
-          tbody.innerHTML = '<tr><td colspan="10" class="muted" style="text-align:center;padding:28px;">No matching hubs.</td></tr>';
+          tbody.innerHTML = '<tr><td colspan="11" class="muted" style="text-align:center;padding:28px;">No matching hubs.</td></tr>';
           return;
         }
         tbody.innerHTML = rows.map((r, i) => {
@@ -437,16 +551,18 @@
             ? `<span class="badge b-live">LIVE</span>`
             : `<span class="badge b-zero">0 hits</span>`;
           const aiTag = r.ai_referrals > 0 ? ` <span class="badge b-ai">AI:${r.ai_referrals}</span>` : "";
+          const orgTag = hasNonDirectRef(r.referrers) ? ` <span class="badge b-org">REFERRED</span>` : "";
           const mainRow = `
             <tr class="site-row" data-slug="${esc(r.slug)}">
               <td class="muted">${i + 1}</td>
               <td>
                 <a class="site-link" href="${esc(r.live_url)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(r.name)}</a>
-                ${status}${aiTag}
+                ${status}${orgTag}${aiTag}
                 <div class="muted" style="font-size:0.75rem;">${esc(r.slug)} • ${esc(r.category)}</div>
               </td>
               <td>${platBadge(r.hosting_platform)}</td>
-              <td class="num"><strong>${r.human_views.toLocaleString()}</strong></td>
+              <td class="num"><strong>${r.unique_visitors.toLocaleString()}</strong></td>
+              <td class="num">${r.human_views.toLocaleString()}</td>
               <td class="num">${r.today_views.toLocaleString()}</td>
               <td class="num">${r.clicks.toLocaleString()}</td>
               <td class="num">${r.ai_referrals.toLocaleString()}</td>
@@ -456,7 +572,7 @@
             </tr>
           `;
           const detailRow = expandedSlug === r.slug
-            ? `<tr><td colspan="10" style="padding:0;">${renderDrawer(r)}</td></tr>`
+            ? `<tr><td colspan="11" style="padding:0;">${renderDrawer(r)}</td></tr>`
             : "";
           return mainRow + detailRow;
         }).join("");
@@ -477,6 +593,24 @@
           activeFilter = btn.getAttribute("data-filter");
           renderTable();
         });
+      });
+
+      document.getElementById("rangeSelect").addEventListener("change", (e) => {
+        activeRange = e.target.value;
+        mergeAndRender();
+      });
+
+      document.getElementById("autoRefreshBtn").addEventListener("click", (e) => {
+        if (autoTimer) {
+          clearInterval(autoTimer);
+          autoTimer = null;
+          e.target.textContent = "Auto-Refresh: OFF";
+          e.target.classList.remove("on");
+        } else {
+          autoTimer = setInterval(loadAll, 30000);
+          e.target.textContent = "Auto-Refresh: ON (30s)";
+          e.target.classList.add("on");
+        }
       });
 
       document.getElementById("searchBox").addEventListener("input", renderTable);
@@ -503,7 +637,7 @@
 
       document.getElementById("csvBtn").addEventListener("click", () => {
         const rows = getFilteredSorted();
-        const header = ["slug", "name", "platform", "live_url", "human_views", "today_views", "clicks", "ai_referrals", "bots", "total_views", "last_seen"];
+        const header = ["slug", "name", "platform", "live_url", "unique_visitors", "human_views", "today_views", "clicks", "ai_referrals", "bots", "total_views", "last_seen"];
         const lines = [header.join(",")];
         for (const r of rows) {
           lines.push(header.map((k) => `"${String(r[k] ?? "").replace(/"/g, '""')}"`).join(","));
@@ -511,7 +645,7 @@
         const blob = new Blob([lines.join("\n")], { type: "text/csv;charset=utf-8;" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `empire-traffic-${new Date().toISOString().slice(0, 10)}.csv`;
+        a.download = `empire-traffic-${activeRange}-${new Date().toISOString().slice(0, 10)}.csv`;
         a.click();
       });
 

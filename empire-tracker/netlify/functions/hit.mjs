@@ -18,6 +18,10 @@ export default async (req, context) => {
 
   const ua = req.headers.get("user-agent") || "";
   const country = context?.geo?.country?.code || "UNK";
+  const clientIp =
+    req.headers.get("x-nf-client-connection-ip") ||
+    (req.headers.get("x-forwarded-for") || "").split(",")[0].trim() ||
+    "";
 
   const res = await recordEvent({
     slug: payload.s || payload.slug || "",
@@ -29,6 +33,7 @@ export default async (req, context) => {
     targetUrl: payload.t || payload.target || "",
     userAgent: ua,
     country,
+    clientIp,
   });
 
   if (!res.ok) {

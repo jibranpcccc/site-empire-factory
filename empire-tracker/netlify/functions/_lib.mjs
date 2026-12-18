@@ -1,3 +1,4 @@
+import crypto from "node:crypto";
 import { getStore } from "@netlify/blobs";
 
 export const STORE_NAME = "empire-traffic-v1";
@@ -83,6 +84,15 @@ function pruneDays(days, keepDays = 90) {
   return out;
 }
 
+function pruneDayHashes(dayHashes, keepDays = 7) {
+  const keys = Object.keys(dayHashes || {}).sort();
+  if (keys.length <= keepDays) return dayHashes || {};
+  const kept = keys.slice(-keepDays);
+  const out = {};
+  for (const k of kept) out[k] = dayHashes[k];
+  return out;
+}
+
 export async function recordEvent({
   slug,
   host = "",
@@ -93,6 +103,7 @@ export async function recordEvent({
   targetUrl = "",
   userAgent = "",
   country = "UNK",
+  clientIp = "",
 }) {
   const cleanSlug = String(slug || "").trim().toLowerCase();
   if (!SLUG_RE.test(cleanSlug)) {
@@ -124,6 +135,7 @@ export async function recordEvent({
       host: cleanHost,
       total_views: 0,
       human_views: 0,
+      unique_visitors: 0,
       search_bot_views: 0,
       ai_bot_views: 0,
       other_bot_views: 0,
@@ -132,6 +144,7 @@ export async function recordEvent({
       first_seen: nowIso,
       last_seen: nowIso,
       days: {},
+      day_hashes: {},
       referrers: {},
       ai_engines: {},
       countries: {},
@@ -146,9 +159,10 @@ export async function recordEvent({
 
   doc.days = doc.days || {};
   if (!doc.days[dayKey]) {
-    doc.days[dayKey] = { views: 0, humans: 0, bots: 0, clicks: 0, ai_refs: 0 };
+    doc.days[dayKey] = { views: 0, humans: 0, uniques: 0, bots: 0, clicks: 0, ai_refs: 0 };
   }
   const dayBucket = doc.days[dayKey];
+  if (typeof dayBucket.uniques !== "number") dayBucket.uniques = 0;
 
   if (ev === "click") {
     doc.clicks = (doc.clicks || 0) + 1;
@@ -165,6 +179,24 @@ export async function recordEvent({
     if (!bot_type) {
       doc.human_views = (doc.human_views || 0) + 1;
       dayBucket.humans = (dayBucket.humans || 0) + 1;
+
+      const vh = crypto
+        .createHash("sha256")
+        .update(`${dayKey}|${clientIp}|${userAgent}`)
+        .digest("hex")
+        .slice(0, 12);
+      doc.day_hashes = doc.day_hashes || {};
+      if (!Array.isArray(doc.day_hashes[dayKey])) {
+        doc.day_hashes[dayKey] = [];
+      }
+      if (!doc.day_hashes[dayKey].includes(vh)) {
+        if (doc.day_hashes[dayKey].length < 2000) {
+          doc.day_hashes[dayKey].push(vh);
+        }
+        dayBucket.uniques = (dayBucket.uniques || 0) + 1;
+        doc.unique_visitors = (doc.unique_visitors || 0) + 1;
+      }
+      doc.day_hashes = pruneDayHashes(doc.day_hashes, 7);
     } else if (bot_type === "search_bot") {
       doc.search_bot_views = (doc.search_bot_views || 0) + 1;
       dayBucket.bots = (dayBucket.bots || 0) + 1;
